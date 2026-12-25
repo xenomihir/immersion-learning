@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Learner's own attempt history and profile — written at runtime,
+# personal to this install, not part of the library.
+/data/user/
+
+# Raw pages downloaded from fs.blog for reference. The build reads only
+# the parsed reference/fs-blog/mental-models-index.json, which is committed.
+/reference/fs-blog/pages/
+/reference/fs-blog/index.html

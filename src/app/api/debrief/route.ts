@@ -1,54 +1,78 @@
 import { NextResponse } from 'next/server';
-import { supabase } from '@/lib/supabase';
+import { getCase, getLatestResponse, getMentalModelMap, isMentalModelCase, LOCAL_USER_ID } from '@/lib/db';
+import { scoreModelSelection, selectionVerdict } from '@/lib/mm-score';
 
+/* Re-hydrates a past attempt so a debrief stays readable after the
+   sessionStorage handoff is gone (new tab, refresh, revisit weeks later). */
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
-  const scenarioId = searchParams.get('scenarioId');
-  const userId = searchParams.get('userId') || '00000000-0000-0000-0000-000000000001';
+  const caseId = searchParams.get('caseId') ?? searchParams.get('scenarioId');
+  const userId = searchParams.get('userId') || LOCAL_USER_ID;
 
-  if (!scenarioId) {
-    return NextResponse.json({ error: 'scenarioId required' }, { status: 400 });
+  if (!caseId) {
+    return NextResponse.json({ error: 'caseId required' }, { status: 400 });
   }
 
-  // Fetch the most recent response for this user and scenario
-  const { data: response, error: responseError } = await supabase
-    .from('responses')
-    .select('*')
-    .eq('user_id', userId)
-    .eq('scenario_id', scenarioId)
-    .order('created_at', { ascending: false })
-    .limit(1)
-    .single();
-
-  if (responseError || !response) {
+  const record = getLatestResponse(caseId, userId);
+  if (!record) {
     return NextResponse.json({ error: 'No response found' }, { status: 404 });
   }
 
-  // Fetch the scenario answer key
-  const { data: scenario, error: scenarioError } = await supabase
-    .from('scenarios')
-    .select('answer_causal_chain, answer_dominant_forces, answer_common_mistake, answer_nonobvious_force, answer_probability_note')
-    .eq('id', scenarioId)
-    .single();
+  const learningCase = getCase(caseId);
+  if (!learningCase) {
+    return NextResponse.json({ error: 'Case not found' }, { status: 404 });
+  }
 
-  if (scenarioError || !scenario) {
-    return NextResponse.json({ error: 'Scenario not found' }, { status: 404 });
+  if (isMentalModelCase(learningCase)) {
+    const models = getMentalModelMap();
+    const selection = scoreModelSelection(record.models_selected ?? [], learningCase.models);
+    return NextResponse.json({
+      debrief: {
+        track: 'mental-models',
+        title: learningCase.title,
+        answerKey: {
+          summary: learningCase.answer.summary,
+          per_model: learningCase.answer.per_model.map(m => ({
+            ...m,
+            name: models[m.key]?.name ?? m.key,
+            categoryLabel: models[m.key]?.categoryLabel ?? '',
+            source: models[m.key]?.source ?? null,
+          })),
+          common_mistake: learningCase.answer.common_mistake,
+          transfer: learningCase.answer.transfer,
+        },
+        selection: {
+          ...selection,
+          verdict: selectionVerdict(selection),
+          names: Object.fromEntries(
+            [...selection.correct, ...selection.selected].map(k => [k, models[k]?.name ?? k]),
+          ),
+        },
+        scores: {
+          reasoningScore: record.reasoning_score,
+          feedback: record.ai_feedback || 'AI feedback was not available for this session.',
+        },
+        rationale: record.rationale,
+      },
+    });
   }
 
   return NextResponse.json({
     debrief: {
+      track: 'case-studies',
+      title: learningCase.title,
       answerKey: {
-        causal_chain: scenario.answer_causal_chain,
-        dominant_forces: scenario.answer_dominant_forces,
-        common_mistake: scenario.answer_common_mistake,
-        nonobvious_force: scenario.answer_nonobvious_force,
-        probability_note: scenario.answer_probability_note,
+        causal_chain: learningCase.answer_causal_chain,
+        dominant_forces: learningCase.answer_dominant_forces,
+        common_mistake: learningCase.answer_common_mistake,
+        nonobvious_force: learningCase.answer_nonobvious_force,
+        probability_note: learningCase.answer_probability_note,
       },
       scores: {
-        brierScore: response.brier_score,
-        reasoningScore: response.reasoning_score,
-        feedback: response.ai_feedback || 'AI feedback not available for this session.',
-      }
-    }
+        brierScore: record.brier_score,
+        reasoningScore: record.reasoning_score,
+        feedback: record.ai_feedback || 'AI feedback was not available for this session.',
+      },
+    },
   });
 }

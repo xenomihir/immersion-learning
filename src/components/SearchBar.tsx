@@ -4,24 +4,24 @@ import { useState, useEffect, useRef, useCallback } from 'react';
 import Link from 'next/link';
 import { cleanTitle } from '@/lib/scenario';
 
-interface ScenarioResult {
+interface SearchHit {
   id: string;
+  href: string;
+  track: string;
   title: string;
-  mode: 'focused' | 'immersive' | 'fork';
   difficulty: number;
-  domain_tags: string[];
-  date: string;
+  meta: string;
+  tags: string[];
 }
 
-const MODE_ICONS: Record<string, string> = {
-  focused: 'center_focus_strong',
-  immersive: 'public',
-  fork: 'fork_right',
+const TRACK_ICONS: Record<string, string> = {
+  'case-studies': 'history_edu',
+  'mental-models': 'neurology',
 };
 
 export default function SearchBar() {
   const [query, setQuery] = useState('');
-  const [results, setResults] = useState<ScenarioResult[]>([]);
+  const [results, setResults] = useState<SearchHit[]>([]);
   const [isOpen, setIsOpen] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -38,7 +38,7 @@ export default function SearchBar() {
     setIsLoading(true);
     try {
       const res = await fetch(`/api/search?q=${encodeURIComponent(q)}`);
-      const data: ScenarioResult[] = await res.json();
+      const data: SearchHit[] = await res.json();
       setResults(data);
       setIsOpen(true);
     } catch {
@@ -96,7 +96,7 @@ export default function SearchBar() {
               setIsOpen(true);
             }
           }}
-          placeholder="Search epochs, figures, or junction points..."
+          placeholder="Search cases, models, epochs, or domains..."
           className="w-full bg-parchment-surface border border-subtle rounded-lg py-2 pl-10 pr-4 font-ui-label-md text-ui-label-md text-primary placeholder:text-outline focus:ring-2 focus:ring-cobalt-accent/40 focus:border-cobalt-accent focus:bg-white transition-all outline-none"
         />
         {isLoading && (
@@ -120,45 +120,36 @@ export default function SearchBar() {
             </div>
           ) : (
             <ul>
-              {results.map((scenario) => (
-                <li key={scenario.id}>
+              {results.map((hit) => (
+                <li key={hit.id}>
                   <Link
-                    href={`/scenario/${scenario.id}`}
+                    href={hit.href}
                     onClick={() => setIsOpen(false)}
                     className="flex items-start gap-3 px-4 py-3 hover:bg-parchment-base transition-colors group border-b border-subtle last:border-b-0"
                   >
-                    {/* Mode icon */}
                     <span className="material-symbols-outlined text-cobalt-accent text-[20px] mt-0.5 shrink-0">
-                      {MODE_ICONS[scenario.mode] ?? 'article'}
+                      {TRACK_ICONS[hit.track] ?? 'article'}
                     </span>
 
                     <div className="flex-1 min-w-0">
-                      {/* Title */}
                       <p className="font-headline-sm text-headline-sm text-primary truncate group-hover:text-cobalt-accent transition-colors">
-                        {cleanTitle(scenario.title)}
+                        {cleanTitle(hit.title)}
                       </p>
 
-                      {/* Meta row */}
                       <div className="flex items-center gap-2 mt-1">
-                        {scenario.date && (
-                          <span className="font-ui-label-sm text-ui-label-sm text-on-surface-variant">
-                            {scenario.date}
-                          </span>
-                        )}
-                        <span className="font-ui-label-sm text-ui-label-sm text-on-surface-variant capitalize">
-                          {scenario.mode}
+                        <span className="font-ui-label-sm text-ui-label-sm text-on-surface-variant">
+                          {hit.meta}
                         </span>
-                        {scenario.difficulty && (
+                        {hit.difficulty > 0 && (
                           <span className="font-ui-label-sm text-ui-label-sm text-on-surface-variant">
-                            {'★'.repeat(scenario.difficulty)}
+                            {'★'.repeat(hit.difficulty)}
                           </span>
                         )}
                       </div>
 
-                      {/* Tags */}
-                      {scenario.domain_tags && scenario.domain_tags.length > 0 && (
+                      {hit.tags.length > 0 && (
                         <div className="flex flex-wrap gap-1 mt-1.5">
-                          {scenario.domain_tags.slice(0, 3).map((tag) => (
+                          {hit.tags.slice(0, 3).map((tag) => (
                             <span
                               key={tag}
                               className="font-ui-label-sm text-[11px] px-1.5 py-0.5 rounded bg-cobalt-accent/10 text-cobalt-accent"

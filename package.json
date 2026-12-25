@@ -1,16 +1,18 @@
 {
-  "name": "tmp_app",
+  "name": "history-by-immersion",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "data:build": "node scripts/build-local-data.js && node scripts/build-mm-cases.js",
+    "data:cases": "node scripts/build-mm-cases.js",
+    "test": "node scripts/test-scoring.ts"
   },
   "dependencies": {
     "@google/genai": "^2.7.0",
-    "@supabase/supabase-js": "^2.106.2",
     "lucide-react": "^1.17.0",
     "next": "16.2.7",
     "react": "19.2.4",

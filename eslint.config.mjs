@@ -12,6 +12,12 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Node CommonJS build tooling and downloaded reference material — not
+    // app code, so the TypeScript and Next rules do not apply to them.
+    "scripts/**",
+    "reference/**",
+    "content/**",
+    "fetch_images.js",
   ]),
 ]);
 

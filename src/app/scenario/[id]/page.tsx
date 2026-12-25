@@ -1,5 +1,5 @@
-import { supabase } from '@/lib/supabase';
-import { notFound } from 'next/navigation';
+import { getCase, getForces, getLatestResponse, isMentalModelCase } from '@/lib/db';
+import { notFound, redirect } from 'next/navigation';
 import ResponseForm from '@/components/ResponseForm';
 import Markdown from '@/components/Markdown';
 import Link from 'next/link';
@@ -16,27 +16,22 @@ export const revalidate = 0;
 export default async function ScenarioPage({ params }: { params: Promise<{ id: string }> }) {
   const resolvedParams = await params;
 
-  const [
-    { data: scenario, error: scenarioError },
-    { data: forces }
-  ] = await Promise.all([
-    supabase.from('scenarios').select('*').eq('id', resolvedParams.id).single(),
-    supabase.from('forces').select('key, name, category, description').order('name', { ascending: true })
-  ]);
+  const learningCase = getCase(resolvedParams.id);
 
-  if (scenarioError || !scenario) {
+  /* Mental Models cases live under their own route with their own
+     answer form — send anyone arriving with an MM id to the right page. */
+  if (learningCase && isMentalModelCase(learningCase)) {
+    redirect(`/mental-models/${learningCase.id}`);
+  }
+  if (!learningCase) {
     return notFound();
   }
 
-  const userId = '00000000-0000-0000-0000-000000000001';
-  const { data: existingResponse } = await supabase
-    .from('responses')
-    .select('id')
-    .eq('user_id', userId)
-    .eq('scenario_id', resolvedParams.id)
-    .limit(1);
+  const scenario = learningCase;
+  const forces = getForces();
+  const previousAttempt = getLatestResponse(scenario.id);
 
-  const hasCompleted = existingResponse && existingResponse.length > 0;
+  const hasCompleted = previousAttempt !== null;
   const mode = normalizeMode(scenario.mode);
   const diff = DIFFICULTY_LABELS[scenario.difficulty];
 
@@ -108,7 +103,7 @@ export default async function ScenarioPage({ params }: { params: Promise<{ id: s
 
       {/* Interaction Area */}
       <section className="flex flex-col gap-stack-lg bg-surface p-6 border border-subtle rounded-lg">
-        <ResponseForm scenarioId={scenario.id} forces={forces || []} />
+        <ResponseForm caseId={scenario.id} forces={forces || []} />
       </section>
     </div>
   );

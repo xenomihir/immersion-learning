@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { supabase } from '@/lib/supabase';
+import { getCaseStudies, getResponses } from '@/lib/db';
+import TrackTabs from '@/components/TrackTabs';
 import {
   DIFFICULTY_LABELS,
   TIME_PERIODS,
@@ -28,36 +29,18 @@ export default async function Home({ searchParams }: { searchParams: Promise<SP>
   const activeCountry = sp.country || 'all';
   const activePeriod = sp.period || 'all';
 
-  // Pull everything once (small dataset) and filter in-memory so we can
-  // also derive the available filter options from the full library.
-  const { data: allScenarios, error } = await supabase
-    .from('scenarios')
-    .select('*')
-    .order('difficulty', { ascending: true });
+  // The library is a few hundred KB on disk, so read it once and filter
+  // in memory — that also lets us derive the filter options from it.
+  const library = getCaseStudies().sort((a, b) => a.difficulty - b.difficulty);
 
-  // User stats
-  const userId = '00000000-0000-0000-0000-000000000001';
-  const { data: responses } = await supabase
-    .from('responses')
-    .select('brier_score, reasoning_score, scenario_id')
-    .eq('user_id', userId);
+  // Only this track's attempts count toward the header metrics.
+  const responses = getResponses().filter(r => r.track === 'case-studies');
 
-  const completedCount = responses?.length || 0;
-  let avgBrier = 0;
-  let avgReasoning = 0;
-  if (responses && responses.length > 0) {
-    const validBrier = responses.filter(r => r.brier_score !== null).map(r => Number(r.brier_score));
-    const validReasoning = responses.filter(r => r.reasoning_score !== null).map(r => Number(r.reasoning_score));
-    if (validBrier.length > 0) avgBrier = validBrier.reduce((a, b) => a + b, 0) / validBrier.length;
-    if (validReasoning.length > 0) avgReasoning = validReasoning.reduce((a, b) => a + b, 0) / validReasoning.length;
-  }
-  const completedIds = new Set(responses?.map(r => r.scenario_id) || []);
-
-  if (error) {
-    return <div className="p-8 text-error">Failed to load scenarios.</div>;
-  }
-
-  const library = allScenarios || [];
+  const completedCount = responses.length;
+  const mean = (xs: number[]) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
+  const avgBrier = mean(responses.map(r => r.brier_score).filter((n): n is number => n != null));
+  const avgReasoning = mean(responses.map(r => r.reasoning_score).filter((n): n is number => n != null));
+  const completedIds = new Set(responses.map(r => r.case_id));
 
   // Derive filter option lists from the full library.
   const countries = Array.from(new Set(library.map(s => s.geography).filter(Boolean))).sort();
@@ -137,10 +120,12 @@ export default async function Home({ searchParams }: { searchParams: Promise<SP>
         </div>
       </div>
 
+      <TrackTabs active="case-studies" />
+
       {/* Header & Mode Toggle */}
       <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-stack-md border-b border-subtle pb-stack-sm">
         <div>
-          <h2 className="font-display-lg text-display-lg text-primary tracking-tight">Active Junctions</h2>
+          <h2 className="font-display-lg text-display-lg text-primary tracking-tight">Historical Case Studies</h2>
           <p className="font-body-md text-body-md text-on-surface-variant mt-2 max-w-2xl">
             Select a historical pivot point to begin your analysis.
           </p>

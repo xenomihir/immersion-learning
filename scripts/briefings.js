@@ -1,30 +1,8 @@
-/* ────────────────────────────────────────────────────────────────
-   enrich.js — upgrades the seeded scenarios in two ways:
+/* briefings.js — the long-form scenario briefings, lifted verbatim out of
+   the old Supabase enrich script so the local build can use them offline. */
 
-   1. mode: re-tags the genuinely cross-domain / cross-border economic
-      scenarios as "Immersive" (forces span multiple systems at once),
-      leaving single-domain ones as "Focused".
-   2. setup: replaces the one-paragraph hook with a comprehensive,
-      spoiler-free "~2 page" briefing (markdown) that gives enough
-      context, data, and tension to genuinely test the learner.
-
-   Records are matched by the internal code prefix in the title
-   ("E1 — …", "M10 — …"). Run with:  node scripts/enrich.js
-   ──────────────────────────────────────────────────────────────── */
-
-const path = require('path');
-const { createClient } = require('@supabase/supabase-js');
-require('dotenv').config({ path: path.resolve(__dirname, '../.env.local') });
-
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL,
-  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
-);
-
-/* mode reclassification — 7 cross-system scenarios become Immersive */
 const IMMERSIVE = new Set(['E1', 'E3', 'E4', 'E6', 'E7', 'E8', 'E10']);
 
-/* ── The briefings ──────────────────────────────────────────────── */
 const BRIEFINGS = {
   E1: `It is the summer of 1971, and the financial architecture the Western world has lived inside since 1944 is visibly buckling.
 
@@ -621,45 +599,4 @@ The obvious focus is the plastic. Reason about the channel instead:
 Name the forces at play, identify the decisive variable most people overlook, and assign your probability that the party plan outperforms retail.`,
 };
 
-async function run() {
-  const { data: scenarios, error } = await supabase.from('scenarios').select('id, title, mode');
-  if (error) {
-    console.error('Failed to fetch scenarios:', error);
-    process.exit(1);
-  }
-
-  let updated = 0;
-  for (const s of scenarios) {
-    const codeMatch = s.title.match(/^([A-Z]\d+)/);
-    if (!codeMatch) {
-      console.warn(`No code prefix on "${s.title}" — skipping.`);
-      continue;
-    }
-    const code = codeMatch[1];
-    const briefing = BRIEFINGS[code];
-    if (!briefing) {
-      console.warn(`No briefing authored for ${code} ("${s.title}") — skipping.`);
-      continue;
-    }
-    const mode = IMMERSIVE.has(code) ? 'Immersive' : 'Focused';
-
-    const { error: upErr } = await supabase
-      .from('scenarios')
-      .update({ setup: briefing, mode })
-      .eq('id', s.id);
-
-    if (upErr) {
-      console.error(`Update failed for ${code}:`, upErr);
-    } else {
-      updated++;
-      console.log(`✓ ${code} → mode=${mode}, briefing ${briefing.length} chars`);
-    }
-  }
-
-  console.log(`\nDone. Updated ${updated}/${scenarios.length} scenarios.`);
-}
-
-run().catch(err => {
-  console.error(err);
-  process.exit(1);
-});
+module.exports = { BRIEFINGS, IMMERSIVE };

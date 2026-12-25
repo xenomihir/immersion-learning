@@ -1,0 +1,525 @@
+[
+  {
+    "id": "9f51822d-f1d9-64d7-f8cb-0973f77cb966",
+    "track": "case-studies",
+    "code": "E1",
+    "title": "E1 — Nixon ends Bretton Woods",
+    "mode": "Immersive",
+    "domain_tags": [
+      "economics"
+    ],
+    "forces": [
+      "regime_change",
+      "reflexivity",
+      "cross_border_spillover",
+      "unintended_consequences"
+    ],
+    "difficulty": 3,
+    "obscurity": 2,
+    "date": "Aug 1971",
+    "geography": "USA",
+    "setup": "It is the summer of 1971, and the financial architecture the Western world has lived inside since 1944 is visibly buckling.\n\n## The order that is cracking\nAt Bretton Woods in 1944, the Allied powers built a monetary system with the US dollar at its center. The dollar was fixed to gold at **$35 an ounce**, and every other major currency was pegged to the dollar. Foreign governments could, in principle, hand the United States dollars and demand gold in return. For a quarter century this arrangement gave the world a stable anchor: predictable exchange rates, booming trade, and an American currency that was, quite literally, \"as good as gold.\"\n\n## The pressure building underneath\nThat promise now looks dangerously hollow. Years of spending on the Vietnam War and the Great Society programs at home have pushed more dollars into the world than America holds gold to back. Inflation is climbing toward 5–6%. For the first time in the twentieth century, the United States is sliding toward a **trade deficit**. Foreign confidence is draining: France, under a long-running conviction that the dollar enjoys an \"exorbitant privilege,\" has been aggressively converting its dollars into gold and shipping the bullion home. Others are quietly preparing to do the same.\n\nThe structural trap has a name economists already use — the **Triffin dilemma**: to supply the world with the dollars it needs for trade, America must run deficits, but the more dollars it exports, the less credible the promise to redeem them all for gold becomes. The anchor and the world's appetite for dollars are working against each other.\n\n## Who is in the room\n- **President Nixon**, focused on the 1972 re-election and unwilling to tolerate either rising unemployment (near 6%) or a humiliating run on American gold.\n- **Treasury Secretary John Connally**, a forceful Texan who will soon tell the world that the dollar \"is our currency, but your problem.\"\n- **Fed Chairman Arthur Burns**, worried about inflation but politically entangled.\n- **Paul Volcker**, the Treasury under-secretary for monetary affairs, quietly mapping the options.\n- **Foreign governments and central banks**, holding more dollars than they trust and ready to bolt.\n\n## The numbers on the table\n- Gold peg: **$35/oz**, unchanged since 1934.\n- US gold reserves: down from roughly **$25 billion after the war to around $10 billion**, against far larger foreign dollar holdings.\n- Inflation: **~4–6% and rising**; unemployment: **~6%**.\n- The dollar is widely judged **overvalued** against the German mark and Japanese yen.\n\n## Your task\nNixon is about to address the nation with a dramatic economic package. Do not stop at the headline act — reason through the consequences across three horizons:\n- **~6 months:** What happens to the dollar's value and to the fixed-rate system once confidence breaks?\n- **~2 years:** Can a patched-up version of fixed exchange rates survive, or does something more fundamental give way? What happens to inflation once the old anchor is gone?\n- **~10 years:** How does this reshape the deep architecture of global finance — exchange rates, the role of the dollar, the price of oil, and the flow of capital to the developing world?\n\nTrace the chain, name the forces driving each turn, decide which one most analysts will miss, and commit to a probability before you read the record.",
+    "answer_causal_chain": "**1st order (months):** Nixon suspends gold convertibility, adds an import surcharge and a wage/price freeze; the dollar begins to float and devalue. **2nd order (1–2 yrs):** the attempt to patch the fixed-rate system (Smithsonian Agreement) collapses; by 1973 the world is on floating exchange rates, and with no monetary anchor, 1970s inflation runs hot. **3rd order (decade):** oil is priced in dollars, so OPEC raises prices in 1973 partly to claw back the dollar's lost value; the resulting \"petrodollars\" get recycled through Western banks and lent to Latin America — which sets up the 1980s LatAm debt crisis. Floating FX becomes the permanent architecture of modern finance.",
+    "answer_dominant_forces": "regime_change, reflexivity, cross_border_spillover, unintended_consequences",
+    "answer_common_mistake": "They think it was a story about gold. It was a story about who controls inflation and monetary policy once the anchor is gone.",
+    "answer_nonobvious_force": "The petrodollar recycling loop — it connects a US monetary decision in 1971 to a Latin American sovereign debt crisis a decade and a continent away.",
+    "answer_probability_note": "The end of the peg was near-inevitable by 1971; the inflationary decade that followed was *not* a foregone conclusion — better monetary policy could have produced a much milder outcome.  ---",
+    "status": "live"
+  },
+  {
+    "id": "a2623f03-b9c0-8d75-95de-91f4c35644de",
+    "track": "case-studies",
+    "code": "E2",
+    "title": "E2 — US trucking deregulation (Motor Carrier Act)",
+    "mode": "Focused",
+    "domain_tags": [
+      "economics"
+    ],
+    "forces": [
+      "rent_redistribution",
+      "unintended_consequences",
+      "comparative_advantage"
+    ],
+    "difficulty": 3,
+    "obscurity": 4,
+    "date": "1980",
+    "geography": "USA",
+    "setup": "It is 1980, and an industry that has run on government permission slips for forty-five years is about to be set loose.\n\n## How trucking works today\nSince the **Motor Carrier Act of 1935**, interstate trucking has been tightly governed by the **Interstate Commerce Commission (ICC)**. The ICC decides who may operate, which routes they may serve, and what rates they may charge. A carrier wanting to haul a new commodity or serve a new city must petition the ICC and often fight off objections from existing carriers. Operating authority itself has become a valuable asset, bought and sold like a license.\n\nThe result is an orderly, profitable, and protected industry. Rates are stable and high. The **Teamsters union** is one of the most powerful in America, and unionized drivers earn a substantial wage premium. Empty backhauls are common because the rules make it hard to pick up return freight. Almost everyone inside the system — carriers and drivers alike — does well by it.\n\n## The pressure to change\nThe late 1970s have soured on regulation. Inflation is punishing, and economists across the political spectrum argue that ICC rules inflate shipping costs for every product that moves by road. A deregulation wave is already touching airlines and rail. President **Carter** signs the **Motor Carrier Act of 1980**, which dramatically loosens the rules: far easier entry for new carriers, and broad freedom to set rates.\n\n## Who is affected\n- **Incumbent carriers**, whose protected routes and pricing power are suddenly exposed.\n- **The Teamsters**, whose wage premium rests on limited competition.\n- **New entrants**, who can now buy a truck and compete.\n- **Shippers** — the manufacturers and retailers who pay to move goods — who stand to gain bargaining power.\n- And, less obviously, **anyone downstream** whose business model is shaped by the cost and flexibility of freight.\n\n## The numbers and the setup\n- Regulation in place since **1935**; tens of thousands of carriers operate under ICC authority.\n- Trucking is the dominant mode for moving finished goods across the country.\n- Union density is high; driver wages carry a clear premium over comparable work.\n\n## Your task\nDeregulation will obviously stir up the trucking industry — but the instructive question is where the value ultimately lands. Reason across horizons:\n- **~6 months–2 years:** What happens to the number of carriers, to freight rates, and to the Teamster wage premium?\n- **~2–5 years:** As freight becomes cheap and flexible, which *other* industries can suddenly redesign how they operate?\n- **~10+ years:** When you remove friction from one layer of the economy, who captures the gains two layers downstream — and what entirely new industries does that enable?\n\nTrace the chain, name the forces, and decide who the real winner turns out to be.",
+    "answer_causal_chain": "**1st order:** entry barriers fall, the number of carriers explodes, freight rates drop sharply. **2nd order:** the Teamster wage premium erodes as non-union carriers proliferate; shippers gain negotiating power; just-in-time logistics becomes economically viable for the first time. **3rd order:** the big winner isn't in trucking at all — it's retailers who can exploit cheap, flexible freight. Walmart's hub-and-spoke distribution + cheap trucking = a structural cost advantage that powers everyday-low-prices and reshapes US retail. **4th order:** the entire modern logistics/3PL industry, and the cost base that later made e-commerce viable.",
+    "answer_dominant_forces": "rent_redistribution, unintended_consequences, comparative_advantage",
+    "answer_common_mistake": "They read it as a trucking story. It's a retail and supply-chain story.",
+    "answer_nonobvious_force": "When you remove friction from a layer of the economy, the value often gets captured two layers downstream — here, by retailers, not truckers.",
+    "answer_probability_note": "That deregulation would lower rates was highly likely; that it would midwife the Walmart logistics model specifically was contingent on a firm being ready to exploit it.  ---",
+    "status": "live"
+  },
+  {
+    "id": "c1f27dc7-7d82-4804-a730-1f43a13ed635",
+    "track": "case-studies",
+    "code": "E3",
+    "title": "E3 — Repeal of the Corn Laws",
+    "mode": "Immersive",
+    "domain_tags": [
+      "economics"
+    ],
+    "forces": [
+      "rent_redistribution",
+      "comparative_advantage",
+      "regime_change"
+    ],
+    "difficulty": 4,
+    "obscurity": 4,
+    "date": "1846",
+    "geography": "UK",
+    "setup": "It is 1846, and a British prime minister is preparing to commit an act of political self-destruction in the name of cheaper bread.\n\n## The laws in question\nThe **Corn Laws** — \"corn\" meaning grain of all kinds — have protected British agriculture since 1815 with tariffs that keep foreign grain out and domestic prices high. Their direct beneficiaries are the **landed aristocracy**, whose rents depend on high grain prices, and who dominate Parliament. Their cost falls on **urban workers and the new industrial class**, who pay more for bread and, indirectly, for the labor that bread sustains.\n\nThis is not a narrow tax dispute. It is a contest between two visions of Britain: the old order of land and aristocracy, and the rising order of factories, free trade, and industrial capital.\n\n## The forces converging\n- The **Anti-Corn Law League**, led by Richard Cobden and John Bright, has spent years building one of the first modern mass political campaigns, arguing that cheap food means a richer, more competitive Britain.\n- The **economic theory** is already well developed: David Ricardo's argument for comparative advantage and the gains from trade is decades old and widely understood among the educated.\n- The **Irish potato famine** is now raging across the Irish Sea, and the human catastrophe gives the repeal cause a terrible urgency.\n- **Prime Minister Sir Robert Peel** leads the Conservatives — the very party of the landowners — yet has become convinced that repeal is right.\n\n## Who pays, who gains\n- **Landowners** stand to see their protected rents fall.\n- **Industrial manufacturers** stand to gain cheaper labor and a freer trading world.\n- **Urban workers** stand to gain cheaper bread and higher real wages.\n- **Peel himself** stands to gain nothing personally — and to split his own party by acting against the class that put him in power.\n\n## The numbers and the moment\n- Tariffs in place since **1815**.\n- Britain is the workshop of the world, its industry hungry for export markets and cheap inputs.\n- A landowning Parliament is being asked to vote against its own economic interest.\n\n## Your task\nRepeal looks like a story about bread and famine relief. Look deeper and reason it forward:\n- **Short run:** What happens to grain imports, bread prices, and the real wages of urban workers?\n- **Medium run:** How does cheaper food reshape the competitiveness of British industry — and the balance of economic power between landowners and industrial capital?\n- **Long run:** What does this commit Britain to ideologically for the next several decades, what global trade patterns does it summon into being, and what happens to Peel's party?\n\nTrace the chain, name the dominant force underneath the surface, and assign your probability.",
+    "answer_causal_chain": "**1st order:** grain imports rise, bread prices fall, real wages of urban workers rise. **2nd order:** cheaper food means cheaper labor for industry, boosting British manufacturing competitiveness; the landed gentry's rents fall, shifting economic power from land to industrial capital. **3rd order:** Britain commits to free trade as ideology for ~70 years; a global grain market (US, Russia, later Argentina) expands to feed Britain. Politically, Peel splits and destroys his own party.",
+    "answer_dominant_forces": "rent_redistribution, comparative_advantage, regime_change",
+    "answer_common_mistake": "It's remembered as famine relief — but it was too slow to help the starving Irish. Its real effect was a structural transfer of power from the landed class to industrial capital.",
+    "answer_nonobvious_force": "A tariff repeal was, underneath, a redistribution of *political* power between social classes.",
+    "answer_probability_note": "The economic logic was well understood at the time (Ricardo); the political act of a landowners' party committing class suicide to do it was the genuinely contingent part.  ---",
+    "status": "live"
+  },
+  {
+    "id": "221ab773-711e-f836-d442-d3f992692e16",
+    "track": "case-studies",
+    "code": "E4",
+    "title": "E4 — The Volcker Shock",
+    "mode": "Immersive",
+    "domain_tags": [
+      "economics"
+    ],
+    "forces": [
+      "regime_change",
+      "cross_border_spillover",
+      "reflexivity",
+      "signaling"
+    ],
+    "difficulty": 3,
+    "obscurity": 3,
+    "date": "1979",
+    "geography": "USA / global",
+    "setup": "It is late 1979, and a tall, cigar-chewing new Federal Reserve chairman is about to declare war on an enemy that has defeated every policymaker before him: entrenched inflation.\n\n## The disease\nAmerican inflation is running around **13%** and, far worse, it has burrowed into expectations. Workers demand cost-of-living raises because they expect prices to rise; firms raise prices because they expect costs to rise; the spiral feeds itself. Two oil shocks (1973 and 1979) have hammered the economy. The dollar is weak, gold is soaring, and confidence that anyone can control prices has nearly evaporated. The painful new word of the decade is **\"stagflation\"** — stagnant growth and high inflation together, a combination the old economic playbook said should not even be possible.\n\n## The new sheriff\n**Paul Volcker**, appointed to chair the Fed in August 1979, believes inflation will never break until the Fed is willing to inflict real pain. In October he announces a fundamental shift: the Fed will target the **growth of the money supply** rather than smoothing interest rates, and will let rates rise **as far as necessary** to choke inflation out. This is both a technical change and, crucially, a **signal** — a public commitment to hold the line through whatever comes.\n\n## Who is exposed\n- **The US economy:** households and businesses dependent on credit, as rates climb toward the unthinkable.\n- **Workers**, especially in interest-sensitive industries like housing, autos, and construction.\n- **Politicians**, who must tolerate (or not) the unemployment that tight money will produce in an election cycle.\n- **The developing world:** governments and banks across Latin America that have borrowed heavily in **dollars at floating rates** during the cheap-money 1970s.\n\n## The numbers on the table\n- Inflation: **~13%**.\n- The federal funds rate is being pushed sharply upward, ultimately toward **~20%**.\n- Latin America has absorbed a flood of recycled \"petrodollars\" as dollar-denominated, floating-rate debt.\n\n## Your task\n\"Volcker killed inflation\" is the easy summary. Resist it and reason through the whole system:\n- **~1–2 years:** What does ~20% interest do to credit, to growth, and to unemployment? What is the political cost?\n- **~2–4 years:** Does inflation actually break — and do *expectations* re-anchor? What does that set up for the decades after?\n- **Globally:** What does a strong dollar and sky-high US rates do to every borrower on earth who owes in dollars? Where does the crisis surface that has nothing to do with American inflation?\n\nTrace the chain, identify the cross-border force that turns a domestic policy into a foreign solvency event, and commit to your probability.",
+    "answer_causal_chain": "**1st order:** rates spike toward ~20%, credit seizes, and the US falls into a severe 1981–82 recession with unemployment near 10%. **2nd order:** inflation breaks — down to ~4% by 1983 — and, crucially, inflation *expectations* re-anchor, laying the groundwork for the low-inflation \"Great Moderation.\" **3rd order:** sky-high US rates and a strong dollar make dollar-denominated debt unpayable for emerging markets; Mexico defaults in August 1982, triggering the Latin American debt crisis and a \"lost decade.\" **4th order:** central-bank credibility and independence become the global template for fighting inflation.",
+    "answer_dominant_forces": "regime_change, cross_border_spillover, reflexivity, signaling",
+    "answer_common_mistake": "They stop at \"Volcker killed inflation.\" They miss that the same tightening exported a sovereign debt crisis to the developing world.",
+    "answer_nonobvious_force": "Monetary tightening in one country is a solvency event for every dollar-borrower on earth.",
+    "answer_probability_note": "Breaking inflation was likely *if* the Fed held its nerve through the recession — the real uncertainty was political tolerance for ~10% unemployment.  ---",
+    "status": "live"
+  },
+  {
+    "id": "a0c094e1-4f50-c7eb-72ae-ac46bc27d552",
+    "track": "case-studies",
+    "code": "E5",
+    "title": "E5 — India's 1991 liberalization",
+    "mode": "Focused",
+    "domain_tags": [
+      "economics"
+    ],
+    "forces": [
+      "crisis_as_enabler",
+      "rent_redistribution",
+      "regime_change"
+    ],
+    "difficulty": 3,
+    "obscurity": 3,
+    "date": "1991",
+    "geography": "India",
+    "setup": "It is mid-1991, and the world's largest democracy is roughly two weeks from running out of money.\n\n## The wall India has built\nSince independence, India has run a tightly planned economy often called the **\"License Raj.\"** To open a factory, expand output, import a machine, or enter a new line of business, a private firm must obtain government licenses — a maze of permits that protects incumbents, throttles competition, and keeps India largely closed to foreign goods and capital. Tariffs are among the highest in the world. The economy has grown for decades at a sluggish pace cynically nicknamed the **\"Hindu rate of growth,\"** around 3.5% a year, even as East Asia races ahead.\n\n## The crisis at the door\nA balance-of-payments emergency has now arrived. Foreign-exchange reserves have dwindled to roughly **two weeks of imports**. The Gulf War has spiked oil prices and cut remittances from Indian workers abroad. To raise emergency cash and avoid outright default, India has had to physically **airlift gold** to pledge as collateral to the Bank of England and the Bank of Japan — a national humiliation. A new government under Prime Minister **P. V. Narasimha Rao**, with **Manmohan Singh** as finance minister, takes office facing imminent insolvency.\n\n## Who holds the cards\n- **The reformers** (Rao, Singh) who may use the emergency to do what was politically impossible before.\n- **The IMF**, whose emergency lending comes with conditions.\n- **Entrenched interests** — protected industrialists and the bureaucracy — who benefit from the License Raj.\n- **A vast, young population** whose economic future hangs on the choices made in the next months.\n\n## The numbers and the moment\n- Reserves: **~2 weeks of import cover**.\n- Trend growth: **~3.5%**, far below Asian peers.\n- Tariffs and licensing: among the most restrictive in the world.\n\n## Your task\nA reform under a gun to the head is not the same as a reform freely chosen. Reason it through:\n- **Short run:** What immediate measures does a near-default force — on the currency, on licensing, on tariffs, on foreign investment?\n- **Medium run:** If the private sector and foreign capital are unleashed, which sectors respond first?\n- **Long run:** Can a forced, crisis-driven liberalization become deep and durable enough to re-rate the entire growth trajectory of a nation of hundreds of millions — and which force, more than vision, made it stick?\n\nTrace the chain, name the enabling force, and assign your probability.",
+    "answer_causal_chain": "**1st order:** the rupee is devalued, an IMF program is taken, industrial licensing is largely scrapped, tariffs are cut, and foreign investment is opened up. **2nd order:** the private sector is unleashed, foreign capital enters, and a services/IT export boom begins. **3rd order:** GDP growth re-rates from the ~3.5% \"Hindu rate of growth\" toward 6–8%; a large urban middle class emerges; India integrates into the global services economy. **4th order:** the IT, outsourcing, and eventually startup economy that defines modern India.",
+    "answer_dominant_forces": "crisis_as_enabler, rent_redistribution, regime_change",
+    "answer_common_mistake": "The reforms get framed as a visionary choice. They were forced — a balance-of-payments gun to the head made politically impossible reforms suddenly necessary.",
+    "answer_nonobvious_force": "The binding constraint wasn't a shortage of good ideas; it was the absence of political cover, which only a near-default could supply.",
+    "answer_probability_note": "Some liberalization was near-certain given the crisis; the *depth* and durability of it was the contingent, impressive part.  ---",
+    "status": "live"
+  },
+  {
+    "id": "7ec9ddd5-04ff-3a4a-c4fd-41f9612ac6ad",
+    "track": "case-studies",
+    "code": "E6",
+    "title": "E6 — The Plaza Accord",
+    "mode": "Immersive",
+    "domain_tags": [
+      "economics"
+    ],
+    "forces": [
+      "cross_border_spillover",
+      "unintended_consequences",
+      "narrative_momentum"
+    ],
+    "difficulty": 4,
+    "obscurity": 3,
+    "date": "Sep 1985",
+    "geography": "Japan / G5",
+    "setup": "It is September 1985, and in a gilded room at New York's Plaza Hotel the finance ministers of the five richest economies are about to agree to deliberately crash the value of the dollar.\n\n## The imbalance\nThe US dollar has become enormously strong, driven up by Volcker's high interest rates and a flood of foreign capital. A strong dollar makes American exports expensive and imports cheap, and the **US trade deficit has ballooned**. American manufacturers — autos, steel, machinery — are being undercut and are lobbying furiously in Congress for **protectionist tariffs**. The political pressure to \"do something\" about the deficit is intense, and a trade war is a real possibility.\n\n## The deal\nTo relieve that pressure without tariffs, the **G5** (United States, Japan, West Germany, France, and the United Kingdom) agree at the Plaza Hotel to **coordinate intervention in currency markets to push the dollar down** — and, in particular, to push the Japanese **yen** and German mark sharply **up**. The logic is straightforward: a weaker dollar should, over time, narrow the American trade gap and let off the protectionist steam.\n\n## Who is in the room — and who will react\n- **US Treasury (James Baker)**, seeking trade relief and a defused Congress.\n- **Japan's Ministry of Finance and the Bank of Japan**, agreeing to a much stronger yen that will hammer Japan's export champions.\n- **West Germany**, similarly accepting a stronger mark.\n- The unspoken fourth player: **how each central bank responds** to the shock its own economy now absorbs.\n\n## The numbers and the setup\n- Starting point: the yen trades around **240 per dollar**.\n- The intended move: a large, coordinated **appreciation of the yen and mark** (the yen will head toward ~120/$ over two years).\n- Japan's economy is deeply dependent on exports; a soaring yen threatens its industrial heartland.\n\n## Your task\nThis is filed in textbooks as a successful act of currency cooperation. Reason past the headline:\n- **~1–2 years:** What does a rapidly appreciating yen do to Japanese exporters — and how is the Bank of Japan likely to respond to cushion the blow?\n- **~2–4 years:** Where does that policy response send cheap money flowing inside Japan?\n- **~5–10 years:** What does the central bank's reaction — not the trade balance everyone is watching — ultimately do to Japanese asset prices and to the following decade?\n\nTrace the chain, locate the non-obvious link that runs through the central bank's reaction rather than the trade flows, and commit to your probability.",
+    "answer_causal_chain": "**1st order:** the yen appreciates dramatically (roughly 240 to 120 per dollar over two years). **2nd order:** the strong yen hammers Japanese exporters, so the Bank of Japan slashes interest rates to cushion the blow — flooding the system with cheap money. **3rd order:** that cheap money pours into stocks and real estate, inflating a colossal asset bubble (the Nikkei nears 39,000 by end-1989; Tokyo land values reach absurd heights). **4th order:** the bubble bursts in 1990, producing a balance-sheet recession and Japan's \"lost decades.\"",
+    "answer_dominant_forces": "cross_border_spillover, unintended_consequences, narrative_momentum",
+    "answer_common_mistake": "It's filed as a successful currency-coordination deal. Arguably it lit the fuse on the Japanese asset bubble.",
+    "answer_nonobvious_force": "The link from the agreement to the bubble runs through the *central bank's reaction* to the currency shock — not through the trade balance everyone was focused on.",
+    "answer_probability_note": "The yen's rise was the *intended* outcome; the asset bubble was a policy choice (BoJ over-easing), not an inevitability — which is exactly why it's instructive.  ---",
+    "status": "live"
+  },
+  {
+    "id": "40b38b1c-a540-2a89-cd7c-086b82db14a5",
+    "track": "case-studies",
+    "code": "E7",
+    "title": "E7 — The Black Death and the end of serfdom",
+    "mode": "Immersive",
+    "domain_tags": [
+      "economics"
+    ],
+    "forces": [
+      "rent_redistribution",
+      "institutions_mediate_shocks",
+      "comparative_advantage"
+    ],
+    "difficulty": 4,
+    "obscurity": 3,
+    "date": "1347–1351",
+    "geography": "Europe",
+    "setup": "It is 1347. A pestilence carried on ships and rumor is arriving in Europe, and over the next four years it will kill perhaps **a third of everyone alive** on the continent.\n\n## A world of fixed places\nMedieval Europe is built on **serfdom** and the manor. Most people are peasants bound to the land, owing labor and dues to a lord in exchange for protection and the right to farm. Labor is abundant and cheap; land is the scarce, precious asset; and the legal and social order assumes this will never change. Wages are low, rents are high, and a peasant's bargaining power is essentially nil — because there is always another pair of hands.\n\n## The shock\nThe **Black Death** inverts the oldest fact of this economy. Within a few years, the relationship between people and land flips: suddenly **labor is desperately scarce** and land sits idle for want of hands to work it. The survivors find themselves holding something they have never had before — leverage.\n\n## The tension\nLords will not surrender the old order quietly. Across Europe, rulers will try to **freeze wages and bind peasants in place by decree** (England will pass its Statute of Labourers in 1351). The question is whether such laws can hold against the raw arithmetic of supply and demand — and, crucially, whether the *same* shock produces the *same* result everywhere.\n\n## Who is in the play\n- **Surviving peasants and laborers**, suddenly able to bargain, move, or demand wages.\n- **Landowners**, watching rents fall and labor costs rise, reaching for the law to stop it.\n- **Monarchs and local power structures**, whose strength or weakness will shape what is actually enforceable.\n- **Two regions** — call them Western and Eastern Europe — about to receive an identical biological shock through very different institutions.\n\n## The numbers and the setup\n- Mortality: roughly **30–60%** of the population over **1347–1351**.\n- The pre-existing order: serfdom, cheap labor, expensive land, weak peasant leverage.\n\n## Your task\nA catastrophe this total feels purely destructive. For the survivors, reason about who gains power:\n- **Over the following decades:** What happens to wages and to land rents when a third of the workforce vanishes? Can wage-freezing decrees succeed?\n- **The deeper puzzle:** Why might **two regions hit by the identical shock end up in opposite places** — one drifting toward freedom and wage labor, the other toward tighter bondage?\n\nTrace the chain, identify the force that decides the outcome even though the shock was the same everywhere, and assign your probability.",
+    "answer_causal_chain": "**1st order:** a catastrophic labor shortage. **2nd order:** surviving workers suddenly have bargaining power — wages rise, land rents fall. Lords try to freeze wages by decree (England's Statute of Labourers, 1351) and largely fail. **3rd order:** in Western Europe, serfdom erodes as labor mobility and wage work spread. In Eastern Europe, paradoxically, lords *tightened* control — the \"second serfdom.\" Same shock, opposite institutional response.",
+    "answer_dominant_forces": "rent_redistribution, institutions_mediate_shocks, comparative_advantage",
+    "answer_common_mistake": "They treat a disaster as purely destructive. For the survivors, it was one of history's largest transfers of economic power to labor.",
+    "answer_nonobvious_force": "The outcome was determined by *institutions*, not by the shock. Where peasants had leverage and weak lords, they won freedom; where lords were organized, they won tighter control. The shock was identical; the institutions decided everything.",
+    "answer_probability_note": "Rising wages after mass death is near-deterministic (supply and demand). The *institutional* outcome (freedom vs. second serfdom) was genuinely path-dependent.  ---",
+    "status": "live"
+  },
+  {
+    "id": "fc383c38-29e4-9158-4eee-941a94367c60",
+    "track": "case-studies",
+    "code": "E8",
+    "title": "E8 — Smoot-Hawley Tariff",
+    "mode": "Immersive",
+    "domain_tags": [
+      "economics"
+    ],
+    "forces": [
+      "retaliation_coordination_failure",
+      "fallacy_of_composition"
+    ],
+    "difficulty": 2,
+    "obscurity": 3,
+    "date": "1930",
+    "geography": "USA / global",
+    "setup": "It is 1930. The economy is sliding into what does not yet have a name — the Great Depression — and Congress's answer is to raise a wall around America.\n\n## The bill\nThe **Smoot-Hawley Tariff Act** is about to sharply raise US tariffs on thousands of imported goods. Its stated purpose is to protect American farmers, already battered by collapsing crop prices, and to shield domestic manufacturers from foreign competition as unemployment climbs. To its sponsors and many in Congress, the logic feels like common sense: keep foreign goods out, and American producers and jobs will be spared.\n\n## The warning\nThe economics profession disagrees almost unanimously. More than **a thousand economists** sign a public petition begging President **Hoover** to veto the bill, warning that tariffs this steep will raise prices for consumers, fail to help the groups they target, and — most dangerously — **invite retaliation** from America's trading partners. Business leaders, including Henry Ford, lobby against it. Hoover privately dislikes it. He signs it anyway.\n\n## The mechanism to reason about\nA tariff feels like a one-sided move: *we* raise *our* wall, *they* are kept out. But trade is a web of relationships. Other countries export to America and hold their own struggling farmers and factories. The central question is what **they** do in response — and what happens to American **exporters** when they do.\n\n## Who is exposed\n- **American consumers**, who will pay more for tariffed goods.\n- **American exporters** — especially farmers selling wheat, cotton, and machinery abroad — who depend on open foreign markets.\n- **Trading partners** (Canada and Europe first), each with domestic industries to protect and a public demanding reciprocity.\n- **The world trading system** as a whole, already fragile in a contracting global economy.\n\n## The numbers and the setup\n- The Depression is just beginning; unemployment is rising fast.\n- World trade is large but vulnerable, and many countries are simultaneously contracting their money supplies.\n- The tariff covers a vast range of goods at sharply higher rates.\n\n## Your task\n\"A tariff protects\" is the intuition. Reason about the system, not the slogan:\n- **Short run:** What happens to import prices, and how do trading partners respond?\n- **Medium run:** What happens to American *exports* once retaliation spreads — and to the total volume of world trade?\n- **Long run:** How deep does the contraction go when every nation protects itself at once, and what do postwar institution-builders later design specifically to prevent a repeat?\n\nTrace the chain, name the coordination failure at its heart, and commit to your probability.",
+    "answer_causal_chain": "**1st order:** import prices rise. **2nd order:** trading partners retaliate with their own tariffs (Canada and Europe first), and US *exports* collapse. **3rd order:** world trade contracts by roughly two-thirds between 1929 and 1933; the Depression deepens and globalizes; economic nationalism spreads. **4th order:** after WWII, the architects of GATT and the Bretton Woods institutions design the entire postwar trade order specifically to prevent a repeat.",
+    "answer_dominant_forces": "retaliation_coordination_failure, fallacy_of_composition",
+    "answer_common_mistake": "They think a tariff \"protects.\" The dominant effect here was the *retaliation*, which made everyone — exporters most of all — worse off.",
+    "answer_nonobvious_force": "It's a coordination failure: each country protecting itself shrinks the whole pie, and the protectionist ends up hurting his own exporters more than he helps the protected industry.",
+    "answer_probability_note": "Retaliation was highly predictable (and was predicted). The depth of the trade collapse was amplified by the simultaneous monetary contraction — multiple forces stacking.  ---",
+    "status": "live"
+  },
+  {
+    "id": "424871d3-b6f4-aa93-5e44-01c528028560",
+    "track": "case-studies",
+    "code": "E9",
+    "title": "E9 — China's One-Child Policy",
+    "mode": "Focused",
+    "domain_tags": [
+      "economics"
+    ],
+    "forces": [
+      "demographic_momentum",
+      "unintended_consequences",
+      "moral_hazard_incentives"
+    ],
+    "difficulty": 3,
+    "obscurity": 2,
+    "date": "1979–80",
+    "geography": "China",
+    "setup": "It is 1979, and China's leaders, fearing that a surging population will swallow the gains of the reforms they are just beginning, are about to legislate the most intimate decision a family makes.\n\n## The fear\nChina's population has grown rapidly, and the leadership under Deng Xiaoping is convinced that runaway numbers will outpace food, jobs, and the country's ability to modernize. The proposed remedy is sweeping: a **strict limit of one child per family**, enforced with real penalties — fines, social pressure, and administrative force — and exceptions only at the margins. The policy is framed as a hard but necessary act of national planning.\n\n## The forces in motion\n- **Demographic momentum:** population structures change slowly and carry effects forward for generations. A birth-rate change today reshapes the workforce, the elderly population, and the ratio between them decades from now.\n- **Incentives and enforcement:** when the state attaches heavy penalties to a deeply personal choice, families will adapt in ways the planners may not intend.\n- **Culture:** a strong traditional preference for sons sits underneath the policy, and a new technology — **ultrasound** — is beginning to make the sex of an unborn child knowable.\n\n## Who is affected\n- **Families**, navigating a one-child limit against deep cultural expectations.\n- **The future workforce and economy**, which will first swell with workers and later thin out.\n- **The elderly of the future**, increasingly dependent on a shrinking base of young adults.\n- **An entire generation of children**, whose sex ratio may be quietly distorted.\n\n## The numbers and the setup\n- The policy begins in **1979–80**.\n- China is labor-rich and just opening to the world; a large young workforce is about to power an industrial boom.\n- The natural sex ratio at birth is roughly **105 boys per 100 girls**; cultural son-preference plus new technology could push it far higher.\n\n## Your task\nJudge this not by its stated goal but by the long arc of its consequences, across very different timescales:\n- **~10 years:** What happens to the birth rate, and what kind of workforce does that create?\n- **~20 years:** How does a large working-age share with few dependents affect growth — the \"demographic dividend\"?\n- **~30–40 years:** When the bill comes due, what does the age structure look like? What happens to the ratio of workers to retirees, to the marriage market, and to the sex ratio — and can any of it be reversed by simply repealing the policy later?\n\nTrace the chain across decades, name the force with the longest lag in all of economics, and assign your probability.",
+    "answer_causal_chain": "**1st order (years):** the birth rate falls sharply. **2nd order (~20 yrs):** a \"demographic dividend\" — a huge working-age share with few dependents — helps power the 1990s–2000s manufacturing and growth boom. **3rd order (~30–40 yrs):** the bill arrives. Rapid aging, a shrinking workforce after the mid-2010s, the \"4-2-1\" burden (one child supporting two parents and four grandparents), and a badly skewed sex ratio (~117 boys per 100 girls) from sex-selective abortion — tens of millions of \"missing women\" and a distorted marriage market. **4th order:** the policy is reversed (two-child in 2016, three-child in 2021), but fertility doesn't bounce back — norms have shifted permanently.",
+    "answer_dominant_forces": "demographic_momentum, unintended_consequences, moral_hazard_incentives",
+    "answer_common_mistake": "They judge it on its stated goal (population control). The second- and third-order demographic and gender consequences dwarf that — and they arrive 30 years later.",
+    "answer_nonobvious_force": "Demographic momentum is the longest lag in economics. The policy's largest costs landed a full generation after it \"worked,\" and they're nearly impossible to reverse.",
+    "answer_probability_note": "Aging was a near-certain consequence; the *severity* of the sex-ratio distortion depended on the interaction with cultural son-preference and the availability of ultrasound — forces stacking again.  ---",
+    "status": "live"
+  },
+  {
+    "id": "a1e4f870-481f-fe0f-a1c0-e3cfdf75691d",
+    "track": "case-studies",
+    "code": "E10",
+    "title": "E10 — The Hartz reforms",
+    "mode": "Immersive",
+    "domain_tags": [
+      "economics"
+    ],
+    "forces": [
+      "comparative_advantage",
+      "cross_border_spillover",
+      "regime_change"
+    ],
+    "difficulty": 4,
+    "obscurity": 4,
+    "date": "2003–05",
+    "geography": "Germany / Eurozone",
+    "setup": "It is the early 2000s, and the country once celebrated as Europe's economic engine is being called, to its face, **\"the sick man of Europe.\"**\n\n## The malaise\nGermany is stuck. Unemployment is chronically high, growth is sluggish, and its labor market is famously rigid — generous and open-ended unemployment benefits, strong protections, and high barriers to flexible work. Reunification has been costly, and the country has entered the **euro**, meaning it can no longer devalue its own currency to regain competitiveness. The old levers are gone, and the economy feels sclerotic.\n\n## The reform\nChancellor **Gerhard Schröder's** government pushes through a politically explosive package known as the **Hartz reforms (Hartz I–IV)**, phased in across 2003–2005. They **tighten unemployment benefits** (especially long-term support), impose **job-search obligations**, **liberalize temporary and agency work**, and create low-hour **\"mini-jobs.\"** The aim is to make German labor cheaper, more flexible, and more attractive to employ.\n\n## The crucial context: the euro\nThis is where the scenario stops being purely domestic. Inside a shared currency, a country cannot devalue to become more competitive — it can only get cheaper by holding down its own **costs and wages** relative to its neighbors. So a German labor reform is not just a domestic jobs policy; it changes Germany's competitive position **against France, Italy, Spain, Greece, and Portugal**, who share the euro and cannot devalue back.\n\n## Who is affected\n- **German workers**, gaining jobs but also a growing low-wage sector.\n- **German exporters**, whose relative costs are about to fall.\n- **Germany's eurozone partners**, whose competitiveness is defined *relative* to Germany's.\n- **The architecture of the euro itself**, which has no mechanism to absorb large, persistent imbalances between members.\n\n## The numbers and the setup\n- Reforms phased in **2003–2005**.\n- Germany shares a currency it cannot devalue with much of southern Europe.\n- Current-account balances within the eurozone are an accounting mirror: one country's large surplus is another's deficit.\n\n## Your task\nThis is remembered as the \"German jobs miracle.\" Reason about the whole currency union, not just Germany:\n- **Short run:** What happens to German employment, labor costs, and export competitiveness?\n- **Medium run:** If German unit labor costs fall relative to its neighbors *inside a shared currency*, what must happen to trade balances across the eurozone?\n- **Long run:** How do persistent German surpluses and mirror-image southern deficits build up the vulnerabilities that detonate in the **2010–12 eurozone crisis** — and what is the domestic political backlash to a large low-wage sector?\n\nTrace the chain across borders, name the force that turns a national labor reform into a balance-of-payments weapon, and assign your probability. (Economists genuinely contest the strength of this link — argue your case.)",
+    "answer_causal_chain": "**1st order:** benefits tighten, labor becomes cheaper and more flexible, employment rises. **2nd order:** German unit labor costs fall relative to its eurozone neighbors; German export competitiveness surges. **3rd order:** Germany runs large, persistent current-account surpluses *inside the euro* — which by accounting identity means mirror-image deficits in southern Europe (Greece, Spain, Portugal). Those imbalances build up the vulnerabilities that detonate in the 2010–12 eurozone crisis. **4th order:** domestically, a large low-wage sector and rising inequality fuel a later political backlash.",
+    "answer_dominant_forces": "comparative_advantage, cross_border_spillover, regime_change",
+    "answer_common_mistake": "It's celebrated as the \"German jobs miracle.\" Inside a shared currency, German competitiveness gains were partly its neighbors' *losses* — there's no exchange rate to absorb the adjustment.",
+    "answer_nonobvious_force": "In a currency union, a national labor reform doubles as a balance-of-payments weapon aimed at your trading partners, because they can't devalue to compete back.",
+    "answer_probability_note": "The domestic jobs improvement was a fairly direct effect; the link to the eurozone crisis is contested among economists — present it as a strong hypothesis, not settled fact, and let the learner argue it.  ---  # MARKETING (10)  ---",
+    "status": "live"
+  },
+  {
+    "id": "7ed83c4e-d86f-d871-3125-117188453a47",
+    "track": "case-studies",
+    "code": "M1",
+    "title": "M1 — De Beers, \"A Diamond Is Forever\"",
+    "mode": "Focused",
+    "domain_tags": [
+      "marketing"
+    ],
+    "forces": [
+      "manufactured_scarcity",
+      "narrative_momentum",
+      "identity_signaling",
+      "signaling"
+    ],
+    "difficulty": 3,
+    "obscurity": 3,
+    "date": "1938–47",
+    "geography": "USA",
+    "setup": "It is 1938. Diamond prices are depressed, the world is between wars and depressions, and a company that controls most of the world's diamonds is about to attempt something audacious: to rewrite what marriage itself requires.\n\n## The company and its problem\n**De Beers** dominates the global diamond supply — it can throttle how many stones reach the market and thus defend prices. But demand is the weak link. Diamonds are not especially rare in the ground, they have little practical use, and in a depressed economy they are an easy luxury to skip. In the United States, the engagement-ring market is soft, and there is no ironclad social rule that an engagement *requires* a diamond at all.\n\n## The plan\nDe Beers hires the advertising agency **N.W. Ayer** with a sweeping mandate: not to sell a product, but to **manufacture a social norm**. The goal is to make a diamond engagement ring feel non-negotiable — an expected, even obligatory, part of getting married in America. The campaign will work on emotion, on social expectation, and on the meaning of the stone rather than its physical qualities. In **1947**, a copywriter will coin a four-word line — *\"A Diamond Is Forever\"* — that becomes one of the most effective slogans ever written.\n\n## The machinery to analyze\n- **Manufactured scarcity:** supply is deliberately controlled to keep stones \"rare.\"\n- **Norm creation:** the idea that a proper proposal *demands* a diamond, complete with an invented guideline for how much one should spend.\n- **Emotional anchoring:** fusing romantic, eternal love to a hard commodity.\n- A subtle masterstroke hiding in the word *forever* — think about what \"a diamond is forever\" implies about ever *selling* one.\n\n## Who is being moved\n- **Young couples**, for whom the ring becomes a test of love and seriousness.\n- **The broader culture**, absorbing a \"tradition\" that is in fact brand-new.\n- **The resale market**, and whether one ever forms at all.\n\n## Your task\nThis is not really a story about jewelry. Reason about the strategic structure:\n- What forces, working together, can turn an optional luxury into a social obligation?\n- Why might making resale feel emotionally unthinkable be even more important than any single advertisement?\n- How durable can a manufactured norm be — could it still be intact most of a century later?\n\nName the forces at play, identify the non-obvious one that protects the whole system, and assign your probability that the campaign reshapes the culture.",
+    "answer_causal_chain": "Manufactured scarcity (De Beers deliberately throttles supply). Norm creation (engagement *requires* a diamond; the \"two months' salary\" guideline is invented out of thin air). Most cleverly, making resale emotionally taboo — if a diamond is \"forever,\" you'd never sell yours, which means no secondary market ever forms to undercut prices. Emotional anchoring fuses romantic love to a hard commodity.",
+    "answer_dominant_forces": "manufactured_scarcity, narrative_momentum, identity_signaling, signaling",
+    "answer_common_mistake": "They assume demand for diamonds is natural and ancient. It was manufactured in the 20th century — including the social rule about how much you're supposed to spend.",
+    "answer_nonobvious_force": "The masterstroke wasn't selling diamonds; it was *killing the resale market* by making selling one feel like a betrayal of love — which is what protects the artificial scarcity.",
+    "answer_probability_note": "That a coordinated, supply-controlling monopolist with a long campaign could create a norm was plausible; the durability (still intact ~80 years later) is the remarkable part.  ---",
+    "status": "live"
+  },
+  {
+    "id": "1b9df07d-c546-949b-db62-29cd88647b9c",
+    "track": "case-studies",
+    "code": "M2",
+    "title": "M2 — Listerine and the invention of \"halitosis\"",
+    "mode": "Focused",
+    "domain_tags": [
+      "marketing"
+    ],
+    "forces": [
+      "problem_manufacturing",
+      "identity_signaling",
+      "narrative_momentum"
+    ],
+    "difficulty": 2,
+    "obscurity": 4,
+    "date": "1920s",
+    "geography": "USA",
+    "setup": "It is the 1920s. A versatile antiseptic that has been sold as everything from surgical disinfectant to floor cleaner is about to find its real fortune — not by curing a disease, but by inventing one.\n\n## The product without a market\n**Listerine**, made by the Lambert company, is a general-purpose antiseptic with a sharp medicinal taste. It has been marketed for an almost comic range of uses over the years, but none has made it a household giant. The company wants a far bigger market — and bigger markets come from bigger, more universal problems.\n\n## The idea\nSomeone reaches for an obscure, clinical-sounding word: **\"halitosis.\"** It simply means bad breath — an ordinary, occasional fact of human life that nobody previously regarded as a medical condition or a source of shame. The campaign's move is to take that unremarkable thing, give it a frightening medical name, and tie it to the deepest social anxieties of the era: romantic rejection, social failure, the fear of being quietly disliked. The most famous execution will warn of the woman *\"often a bridesmaid, but never a bride.\"*\n\n## The mechanism to analyze\n- **Problem manufacturing:** the growth doesn't come from a better product; it comes from making people newly anxious about a problem they never knew they had.\n- **The power of a clinical name:** calling it \"halitosis\" makes a trivial thing feel real, diagnosable, shameful, and — conveniently — treatable.\n- **Social and romantic stakes:** the ads sell dread of exclusion, not the chemistry of mouthwash.\n\n## Who is being moved\n- **Ordinary people**, taught to worry about their own breath and to suspect they may be offending others without knowing it.\n- **A whole category of \"personal insecurity\" products** that this playbook will later spawn.\n\n## The setup\n- The product itself **does not change** at all.\n- The word \"halitosis\" is technically real but virtually unused in everyday speech before the campaign.\n- Sales are reported to multiply many times over within a few years.\n\n## Your task\nMost people assume advertising sells solutions. Reason about what is actually being sold here:\n- What does it take to convert an unremarkable fact of life into a named condition people will pay to fix?\n- Why is selling the *problem* often more powerful — and more repeatable — than selling the cure?\n- Could this exact playbook be reused for body odor, dandruff, or other manufactured anxieties?\n\nName the forces at play, identify the non-obvious one, and assign your probability that the campaign succeeds.",
+    "answer_causal_chain": "Problem manufacturing — turn an unremarkable fact of life (occasional bad breath) into a named medical condition and a source of social dread. Giving it a clinical name (\"halitosis\") makes it feel real, shameful, and *treatable*. The ads tie it to social and romantic failure (the famous \"often a bridesmaid, but never a bride\"). Sales reportedly multiplied many times over within a few years.",
+    "answer_dominant_forces": "problem_manufacturing, identity_signaling, narrative_momentum",
+    "answer_common_mistake": "They think advertising sells solutions. Here the advertising sold the *problem* first; the solution was the easy part.",
+    "answer_nonobvious_force": "The product never changed. They invented the disease, not the cure — the entire growth came from manufacturing a previously nonexistent anxiety.",
+    "answer_probability_note": "Manufacturing insecurity is a repeatable playbook (later used for body odor, dandruff, \"feminine hygiene\"), which is why this is a high-value pattern to internalize.  ---",
+    "status": "live"
+  },
+  {
+    "id": "10aab8a8-ff43-6042-782c-4f74b641a8dc",
+    "track": "case-studies",
+    "code": "M3",
+    "title": "M3 — The Marlboro Man",
+    "mode": "Focused",
+    "domain_tags": [
+      "marketing"
+    ],
+    "forces": [
+      "meaning_malleability",
+      "identity_signaling",
+      "regime_change"
+    ],
+    "difficulty": 3,
+    "obscurity": 3,
+    "date": "1955",
+    "geography": "USA",
+    "setup": "It is the early 1950s, and one of the most masculine icons in advertising history is about to be born — to rescue a cigarette currently sold to women.\n\n## The awkward starting point\n**Marlboro** is, at this moment, a **women's cigarette**. For years it has been marketed with the gentle slogan *\"Mild as May,\"* and it carries a filter — which, in the cigarette culture of the time, reads as distinctly feminine. Men smoke unfiltered cigarettes and consider filters dainty.\n\n## The shift in the wind\nEmerging health worries about smoking are pushing the whole market toward filtered cigarettes, and manufacturers see that men will increasingly want filters too. But there is a problem: men **will not touch a brand coded as a ladies' product.** The brand's existing meaning is a wall between it and the largest possible market.\n\n## The assignment\nThe legendary ad man **Leo Burnett** takes the account. The product — the cigarette itself — is essentially fixed. What can be rebuilt is its **meaning**. The question is whether you can take a brand drenched in feminine associations and flip its gender coding entirely, without changing the thing in the pack.\n\n## The mechanism to analyze\n- **Meaning malleability:** a product's gender and identity live in its marketing, not in its physical form.\n- **Identity signaling:** smokers will adopt the brand that lets them perform the identity they want.\n- **Symbolic repositioning:** attaching the most aggressively masculine imagery available — the rugged American cowboy, the open range — to override the old coding.\n\n## Who is being moved\n- **Male smokers**, who want a filter but refuse a \"women's\" brand.\n- **The brand's meaning** in the public mind, which must be rebuilt from scratch.\n\n## The setup\n- The cigarette is largely **unchanged**; only its image is in play.\n- Filters are shifting from feminine to mainstream as health fears spread.\n- A strong, simple identity archetype is available to borrow.\n\n## Your task\nReason about how much can change when nothing about the product changes:\n- Can a brand's gender coding really be reversed purely through imagery?\n- Which force is doing the work here — the formula, the filter, or the symbolism?\n- How large and durable could the result be if the repositioning lands?\n\nName the forces at play, identify the non-obvious one, and assign your probability that the cowboy saves the brand.",
+    "answer_causal_chain": "Pure symbolic repositioning. Attach the most aggressively masculine imagery available — the rugged cowboy — to a filtered cigarette to override the feminine coding. The cigarette itself is essentially unchanged; only its *meaning* is rebuilt. It becomes one of the best-selling cigarettes in the world for decades.",
+    "answer_dominant_forces": "meaning_malleability, identity_signaling, regime_change",
+    "answer_common_mistake": "They assume the formula or the product was the lever. It was 100% identity and symbolism.",
+    "answer_nonobvious_force": "A product's gender coding is not fixed — you can flip it entirely without changing the product, because meaning lives in the marketing, not the molecule.",
+    "answer_probability_note": "High-conviction repositioning around a strong identity archetype is a reliable lever; the scale of Marlboro's success was outsized but the *direction* was predictable.  ---",
+    "status": "live"
+  },
+  {
+    "id": "7c3a2eb9-38fc-2cbb-675d-8863c84af145",
+    "track": "case-studies",
+    "code": "M4",
+    "title": "M4 — Volkswagen, \"Think Small\"",
+    "mode": "Focused",
+    "domain_tags": [
+      "marketing"
+    ],
+    "forces": [
+      "counter_positioning",
+      "signaling",
+      "social_proof"
+    ],
+    "difficulty": 3,
+    "obscurity": 3,
+    "date": "1959",
+    "geography": "USA",
+    "setup": "It is 1959 in America, and an agency is about to sell a small, plain, German car to a nation in love with chrome — by telling the truth about it.\n\n## The market mood\nThe American car market runs on **size, chrome, tailfins, horsepower, and aspiration.** Bigger is better; next year's model should look flashier than this year's; advertising shouts. Into this stands the **Volkswagen Beetle**: small, plain, slow, oddly shaped, inexpensive — and German, which in 1959 still carries heavy postwar baggage. By every prevailing standard of the market, it is wrong.\n\n## The agency\nThe account goes to **DDB (Doyle Dane Bernbach)**, a shop that will help define modern advertising. The conventional move would be to disguise the Beetle's weaknesses — make it seem bigger, grander, more American. DDB does the opposite.\n\n## The mechanism to analyze\n- **Counter-positioning:** lean *into* the apparent weaknesses — small, plain, cheap — and reframe them as honesty, thrift, and good sense.\n- **Signaling through restraint:** sparse layouts, lots of white space, self-deprecating copy, understatement. In a sea of bombast, quiet candor is violently distinctive.\n- **Trust through candor:** admitting flaws makes every other claim more believable.\n\n## Who is being moved\n- **American buyers** exhausted by exaggeration, ready to reward something that sounds honest.\n- **The category's unwritten rules**, which DDB is about to break on purpose.\n\n## The setup\n- The product is genuinely small, plain, and cheap — and German.\n- Every competitor is shouting about size and glamour.\n- The lever available is **tone and positioning**, not the car itself.\n\n## Your task\nThe instinct is to hide a product's weaknesses. Reason about the opposite strategy:\n- Why might making the weakness the entire pitch work better than concealing it?\n- Why is honesty *especially* powerful in a market saturated with exaggeration — and would the same approach work in an already-understated market?\n- How much of the effect depends on the surrounding context rather than the copy itself?\n\nName the forces at play, identify the context-dependent condition that makes it work, and assign your probability.",
+    "answer_causal_chain": "Counter-positioning — lean *into* the apparent weaknesses (small, plain, cheap) and reframe them as honesty and good sense. The tone is anti-advertising: self-deprecating copy, lots of white space, understatement — which stands out violently in a sea of bombast. Candor builds trust.",
+    "answer_dominant_forces": "counter_positioning, signaling, social_proof",
+    "answer_common_mistake": "The instinct is to hide a product's weakness. VW made the weakness the entire pitch.",
+    "answer_nonobvious_force": "In a market saturated with exaggeration, honesty is the most disruptive position available — it's scarce, so it's valuable.",
+    "answer_probability_note": "This works specifically *because* everyone else is shouting; the same approach in an already-understated market wouldn't differentiate. Context-dependent, which is a useful nuance to test.  ---",
+    "status": "live"
+  },
+  {
+    "id": "9498fc2b-1570-84ce-6e7f-e6daf87b5197",
+    "track": "case-studies",
+    "code": "M5",
+    "title": "M5 — Avis, \"We Try Harder\"",
+    "mode": "Focused",
+    "domain_tags": [
+      "marketing"
+    ],
+    "forces": [
+      "counter_positioning",
+      "signaling",
+      "identity_signaling"
+    ],
+    "difficulty": 2,
+    "obscurity": 3,
+    "date": "1962",
+    "geography": "USA",
+    "setup": "It is 1962. A car-rental company that has been losing money for years and sits firmly in second place is about to turn its own inferiority into its slogan.\n\n## The position\n**Avis** is the clear **number two** in car rental, well behind the dominant **Hertz**, and has been unprofitable for some time. The conventional wisdom of marketing says you project strength, claim leadership, and never, ever remind customers that you are not the best. Being #2 is something to bury.\n\n## The agency and the idea\n**DDB** takes the account and proposes the opposite of the rulebook: **admit it.** \"Avis is only No. 2 in rent a cars. So why go with us? **We try harder.**\" The campaign converts the company's weakness — its rank — into the very reason to choose it. If we're not on top, the logic runs, then we have to work harder for you: cleaner cars, shorter lines, more effort.\n\n## The mechanism to analyze\n- **Counter-positioning:** own your real place in the category instead of fighting it.\n- **Underdog psychology:** people instinctively sympathize with and root for the scrappy challenger.\n- **Costly, credible admission:** a statement that goes *against your own interest* (\"we're not the leader\") is far more believable than any boast — credibility is highest when the words cost the speaker something.\n\n## Who is being moved\n- **Renters** choosing between an established leader and a hungry challenger.\n- **Avis employees**, handed a rallying identity (\"we try harder\") to live up to.\n\n## The setup\n- Avis is a clear #2 in a category with a dominant #1.\n- The company has been losing money.\n- The lever is positioning and candor, not a new product.\n\n## Your task\nMost firms treat #2 as an embarrassment. Reason about turning it into a promise:\n- Why can an admission against your own interest persuade more than a boast?\n- Why does this lever depend on the category having an obvious leader you're chasing?\n- Would it transfer to a fragmented market with no clear #1?\n\nName the forces at play, identify the non-obvious one, and assign your probability that \"We Try Harder\" returns Avis to profit.",
+    "answer_causal_chain": "Own your real position in the category rather than fight it. Admit you're #2 — and turn it into the reason to choose you: \"We're number two. We try harder.\" Underdog psychology plus a claim that's *credible because it's an admission against your own interest*. Avis returned to profitability.",
+    "answer_dominant_forces": "counter_positioning, signaling, identity_signaling",
+    "answer_common_mistake": "They think being #2 is something to bury. Avis made #2 a service promise.",
+    "answer_nonobvious_force": "An admission against interest is more persuasive than any boast — credibility is highest when the statement costs the speaker something.",
+    "answer_probability_note": "Reliable lever when the category has a dominant #1 and you're a clear #2; doesn't transfer to a fragmented market with no obvious leader.  ---",
+    "status": "live"
+  },
+  {
+    "id": "f98f7702-2122-2dc9-2e79-5521ad8d2c24",
+    "track": "case-studies",
+    "code": "M6",
+    "title": "M6 — New Coke",
+    "mode": "Focused",
+    "domain_tags": [
+      "marketing"
+    ],
+    "forces": [
+      "goodharts_law",
+      "loss_aversion",
+      "identity_signaling"
+    ],
+    "difficulty": 3,
+    "obscurity": 2,
+    "date": "1985",
+    "geography": "USA",
+    "setup": "It is 1985. The world's most famous soft-drink company, rattled by a sweeter rival, has run the taste tests, trusted the data, and is about to replace its 99-year-old formula — with a product that beats both the rival and the original in blind tastings.\n\n## The competitive threat\n**Pepsi** has been gaining share, helped enormously by the **\"Pepsi Challenge\"** — public, blind **sip tests** in which consumers, given a single sip, tend to prefer Pepsi's sweeter taste. The implication is unnerving for **Coca-Cola**: in a fair, blind comparison, people seem to like the competitor better.\n\n## The data-driven decision\nCoca-Cola responds with rigor. It runs an enormous battery of its own blind taste tests and develops a new, sweeter formula — **\"New Coke\"** — that **beats both Pepsi and the original Coke** in those tests. Confident in the numbers, the company makes a fateful choice: it will not add New Coke alongside the classic. It will **replace the original formula entirely**, pulling the century-old recipe from shelves.\n\n## The mechanism to analyze\n- **Goodhart's Law and measurement error:** the test optimized one thing (taste in a single sip) and may be blind to what actually drives the business.\n- **A sip is not a can:** a sweeter taste can win one mouthful and lose a whole drink.\n- **Loss aversion and identity:** people may not want a *better* cola so much as *their* cola — and taking it away may trigger a reaction no taste test could capture.\n\n## Who is being moved — and who is being ignored\n- **Loyal drinkers**, whose attachment is to a brand and a memory, not just a flavor.\n- **The research itself**, which measured taste precisely and meaning not at all.\n\n## The setup\n- New Coke **wins** the blind taste tests, including against the original.\n- The original formula is being **discontinued**, not supplemented.\n- The brand carries decades of emotional and identity weight.\n\n## Your task\nIt is easy to call this a marketing blunder. Reason more precisely about *what kind* of failure it is:\n- What did the taste tests measure well, and what crucial thing did they miss entirely?\n- Why might removing the original trigger a reaction far larger than any flavor preference?\n- Is it possible the eventual outcome — including any reversal — leaves the brand *stronger* than before?\n\nName the forces at play, identify the measurement trap at the center, and assign your probability for how the public reacts.",
+    "answer_causal_chain": "The data lied because the test was wrong. A *sip* test isn't drinking a whole can, and — fatally — it measures nothing about brand attachment. Loss aversion and identity: people didn't want a *better* cola, they wanted *their* cola, and taking it away triggered an outpouring no survey had captured. Coca-Cola reversed course in 79 days.",
+    "answer_dominant_forces": "goodharts_law, loss_aversion, identity_signaling",
+    "answer_common_mistake": "They call it a marketing failure. It was a *research-design* failure — they measured taste and ignored meaning.",
+    "answer_nonobvious_force": "They optimized the thing that was easy to measure (taste) and destroyed the thing that actually drove the business but was invisible in the test (identity and loyalty). Classic Goodhart's Law.",
+    "answer_probability_note": "Given how the test was designed, a backlash was more likely than Coke believed — and the eventual relaunch arguably *strengthened* the brand, a genuinely counterintuitive outcome worth making the learner reason through.  ---",
+    "status": "live"
+  },
+  {
+    "id": "f3e7b6a2-f0f9-78aa-4ca5-408c4f6e6fd1",
+    "track": "case-studies",
+    "code": "M7",
+    "title": "M7 — Marlboro Friday",
+    "mode": "Focused",
+    "domain_tags": [
+      "marketing"
+    ],
+    "forces": [
+      "signaling",
+      "narrative_momentum",
+      "reflexivity",
+      "loss_aversion"
+    ],
+    "difficulty": 4,
+    "obscurity": 3,
+    "date": "Apr 2 1993",
+    "geography": "USA",
+    "setup": "It is April 2, 1993 — a day that will be remembered on Wall Street as **\"Marlboro Friday.\"** The maker of the world's leading premium cigarette is about to slash its price, and in doing so detonate a debate about whether brands are worth anything at all.\n\n## The slow bleed\nFor roughly a decade, cheap **discount and generic cigarettes** have been steadily taking share from premium brands. Deep-discount's share of the market has grown from around **1% to over a third**. Marlboro, the flagship premium brand, has watched its overall share **slip for six straight months** as price-conscious smokers trade down. The premium model — charge more, on the strength of the brand — is under visible strain.\n\n## The decision\n**Philip Morris** announces it will **cut the price of Marlboro by about 20%** (roughly 40 cents a pack) to halt the defection and win smokers back from the discounters. On its face it is a tactical pricing move. To financial markets, it lands as something far larger: a statement about whether a powerful brand can still command a premium at all.\n\n## The mechanism to analyze\n- **Signaling:** does cutting price *defend* the franchise, or *confess* that the brand premium was an illusion?\n- **Reflexivity:** the market's *interpretation* of the cut can reshape beliefs about brand value across completely unrelated companies.\n- **Narrative momentum:** a single ambiguous data point can crystallize into a sweeping story (\"the death of brands\").\n\n## Who is watching\n- **Smokers**, the supposed target — though they may be the least important audience.\n- **Investors**, who must decide what the cut *means* for every branded-goods company.\n- **Other brand giants** — makers of cola, detergent, entertainment — whose stock prices may move on a cigarette pricing decision.\n\n## The setup\n- Discount share: from **~1% to >33%** over a decade.\n- Marlboro's share has fallen for **six straight months**.\n- The price cut is large and public.\n\n## Your task\nThe famous takeaway from this day will be \"brands are dead.\" Reason about whether that's right:\n- **That day:** How do investors read the cut, and what happens to Philip Morris stock — and to other branded-goods companies?\n- **Over the following years:** Does the premium brand actually recover, or was the franchise genuinely broken?\n- **The deeper lesson:** What does this reveal about how violently markets can over-read a single ambiguous signal?\n\nName the forces at play, separate what actually happened from what was *likely*, and assign your probability that Marlboro recovers its share.",
+    "answer_causal_chain": "The core tension: does cutting price *defend* the franchise or *admit* the brand premium is worthless? The market chose the second reading. Philip Morris stock fell 26% in a day, wiping out over $10 billion, and dragged down Coca-Cola, P&G, and Disney too. Pundits declared \"the death of brands\" and the arrival of the value-conscious consumer. They were wrong — branding boomed for the next 30 years and Marlboro recovered its share.",
+    "answer_dominant_forces": "signaling, narrative_momentum, reflexivity, loss_aversion",
+    "answer_common_mistake": "The famous takeaway (\"brands are dead\") was itself the mistake. The real lesson is about *signaling* and how markets violently over-read a single ambiguous data point.",
+    "answer_nonobvious_force": "The price cut's biggest impact wasn't on smokers — it was on what *investors believed* about the durability of brand premiums everywhere. That's reflexivity: a pricing decision reshaped beliefs across unrelated industries in one day.",
+    "answer_probability_note": "Marlboro recovering share was actually the high-probability outcome (it was still the dominant premium brand); the market's \"death of brands\" panic was the low-probability narrative that briefly won. Great for teaching the gap between what happened and what was likely.  ---",
+    "status": "live"
+  },
+  {
+    "id": "33113620-ffaf-b6a1-1fd6-d1367f450457",
+    "track": "case-studies",
+    "code": "M8",
+    "title": "M8 — Old Spice, \"The Man Your Man Could Smell Like\"",
+    "mode": "Focused",
+    "domain_tags": [
+      "marketing"
+    ],
+    "forces": [
+      "buyer_not_user",
+      "social_proof",
+      "narrative_momentum"
+    ],
+    "difficulty": 3,
+    "obscurity": 2,
+    "date": "2010",
+    "geography": "USA",
+    "setup": "It is early 2010. A brand most men associate with their grandfathers is losing the body-wash war — and is about to win it back with a single, counter-intuitive insight about who actually does the shopping.\n\n## The fading brand\n**Old Spice** is seen as dated — \"your grandfather's aftershave\" — and is losing the men's body-wash fight to **Axe**, which owns the young-male-attraction angle, and to **Dove Men+Care**, which is about to launch on the **Super Bowl**. Old Spice needs not just better ads but a different strategy.\n\n## The insight\nMarket research surfaces one quietly explosive fact: roughly **60% of body wash is purchased by women**, frequently for the men in their lives. The users are men; the **buyers** are very often women. The whole category has been aiming its marketing at the user. What if you aimed at the purchaser instead?\n\n## The mechanism to analyze\n- **Buyer ≠ user:** the person who pulls out the wallet is a different person from the one who showers, with different motivations.\n- **Built for sharing:** humor and absurdity designed to be passed around, not just watched.\n- **Real-time participation:** a follow-up \"Response\" campaign that will produce roughly **186 personalized videos in about 2.5 days**, turning a commercial into a live, social event.\n\n## Who is being moved\n- **Women**, addressed directly and playfully, even though they will not use the product.\n- **Men**, reached indirectly and through cultural ubiquity.\n- **The wider internet**, as shareability becomes its own distribution.\n\n## The setup\n- **~60%** of body wash is bought by women.\n- The brand is fighting an entrenched rival (Axe) and a well-funded launch (Dove Men+Care).\n- The stated business goal is a sales lift on the order of **+15%**.\n\n## Your task\nThe obvious move is to market a men's product to men. Reason about the alternative:\n- Why might pointing the entire campaign at *women* outperform targeting the users?\n- How much of the result is the repeatable insight (target the buyer) versus unrepeatable viral luck and timing?\n- What is the decisive, easily-missed fact that reframes the whole strategy?\n\nName the forces at play, separate the durable lesson from the lucky virality, and assign your probability that Old Spice reverses its decline.",
+    "answer_causal_chain": "Buyer ≠ user — so aim the campaign at *women* (the purchasers) even though men are the users. Build it for humor and shareability, then escalate with the real-time \"Response\" campaign (around 186 personalized videos in ~2.5 days) that turned it into a participatory event and dominated category conversation. Results: the goal was +15% sales; sales rose ~60% by May and ~125% by July, and Old Spice became the #1 men's body wash in the US by year-end.",
+    "answer_dominant_forces": "buyer_not_user, social_proof, narrative_momentum",
+    "answer_common_mistake": "They assume a men's product should be marketed to men. The whole campaign was pointed at women.",
+    "answer_nonobvious_force": "The decisive insight was identifying *who actually pulls out the wallet* — a different person than the one who uses the product.",
+    "answer_probability_note": "The \"target the purchaser\" insight was sound; the *viral* scale was partly luck and timing (the Response campaign caught a social-media moment). Separate the repeatable lesson from the unrepeatable virality when scoring.  ---",
+    "status": "live"
+  },
+  {
+    "id": "06acb6f4-ce5e-9f90-f9e2-cf9d5a133e09",
+    "track": "case-studies",
+    "code": "M9",
+    "title": "M9 — Patagonia, \"Don't Buy This Jacket\"",
+    "mode": "Focused",
+    "domain_tags": [
+      "marketing"
+    ],
+    "forces": [
+      "signaling",
+      "identity_signaling",
+      "counter_positioning"
+    ],
+    "difficulty": 3,
+    "obscurity": 3,
+    "date": "2011",
+    "geography": "USA",
+    "setup": "It is Black Friday, 2011 — the loudest shopping day of the American year — and an outdoor-clothing company is about to take out a full-page newspaper ad **begging people not to buy its product.**\n\n## The gesture\n**Patagonia** runs a full-page ad in **The New York Times** showing a photo of its best-selling fleece jacket under a blunt headline: **\"Don't Buy This Jacket.\"** The copy details the environmental cost of producing the garment — the water, the carbon, the waste — and urges customers to buy less, repair what they own, and consume more thoughtfully. On the busiest consumption day of the year, the company is telling people to stop consuming.\n\n## The apparent paradox\nWhy would a company actively discourage sales of its own product? The move only makes sense once you see who Patagonia is really talking to, and what the gesture *signals* rather than what it literally says.\n\n## The mechanism to analyze\n- **Costly signaling:** being visibly willing to *lose sales* is exactly what makes the environmental stance believable — a green *boast* would do the opposite.\n- **Identity and tribe:** anti-consumption *is* the brand; the ad is a flag planted for a specific values-driven community.\n- **Self-selection:** the message repels customers who don't share the values and binds those who do even more tightly.\n\n## Who is being moved\n- **Values-driven customers**, who reward sincerity with deep loyalty.\n- **The wrong customers**, who are gently waved away — which is part of the point.\n\n## The setup\n- The ad runs on **Black Friday**, the peak sales day.\n- It explicitly tells people to buy less and repair more.\n- The brand's customers genuinely hold the environmental values being invoked.\n\n## Your task\nThis looks like anti-marketing. Reason about why it may be precision marketing instead:\n- How can telling the wrong customers to go away *strengthen* the bond with the right ones?\n- Why is a willingness to forgo revenue the credible signal here, where a green slogan would ring hollow?\n- What precondition must hold for this to work — and why would it backfire for a brand without an authentic values base?\n\nName the forces at play, identify the precondition most people miss, and assign your probability that revenue *rises* after the ad.",
+    "answer_causal_chain": "Costly signaling to a values-driven tribe — anti-consumption *is* the brand, and being willing to lose sales is exactly what makes the environmental stance believable. Self-selection: it repels customers who don't share the values and deepens loyalty among those who do. Reported result: revenue *grew* in the period after.",
+    "answer_dominant_forces": "signaling, identity_signaling, counter_positioning",
+    "answer_common_mistake": "They read it as anti-marketing. It's precision marketing to a specific segment — and it increased sales.",
+    "answer_nonobvious_force": "Telling the wrong customers to go away is how you bind the right ones to you. The willingness to forgo revenue is the costly signal that makes the values credible — a boast about being green would have done the opposite.",
+    "answer_probability_note": "This works only for a brand whose customers genuinely hold the stated value and will reward sincerity; copied by a brand without that authentic base, it backfires. Test whether the learner spots that precondition.  ---",
+    "status": "live"
+  },
+  {
+    "id": "1c28f32d-9858-63c5-970c-b3903f88f069",
+    "track": "case-studies",
+    "code": "M10",
+    "title": "M10 — Tupperware and the party-plan",
+    "mode": "Focused",
+    "domain_tags": [
+      "marketing"
+    ],
+    "forces": [
+      "distribution_is_product",
+      "social_proof",
+      "identity_signaling"
+    ],
+    "difficulty": 3,
+    "obscurity": 4,
+    "date": "1950s",
+    "geography": "USA",
+    "setup": "It is the early 1950s. A genuinely clever plastic container is failing on store shelves — and is about to succeed spectacularly by abandoning stores altogether.\n\n## The product nobody understands\n**Tupperware** is a real innovation: lightweight, durable plastic containers with an airtight **\"burp\" seal** that keeps food fresh in a way nothing else on the market does. But in stores it sells poorly. A shopper walking past a shelf has no idea why this plastic bowl is special; the seal's magic is invisible without a **demonstration**. The product's whole value is locked behind a comprehension problem that retail cannot solve.\n\n## The alternative channel\nA saleswoman named **Brownie Wise** champions a radically different approach: don't sell Tupperware in stores at all. Sell it through **home \"Tupperware Parties,\"** where a hostess invites friends and neighbors into her living room, a demonstrator shows off the burp seal, and the social setting does the rest. The product never changes — only where and how it is sold.\n\n## The mechanism to analyze\n- **Distribution-is-the-product:** the real innovation is the **channel**, not the container. The in-person demo solves the comprehension problem that the shelf could not.\n- **Social proof and reciprocity:** you buy partly because your neighbor welcomed you into her home, and because everyone around you is buying.\n- **A self-replicating salesforce:** customers become hosts become sellers — the model that will later generalize into direct selling and MLM.\n- **Reaching an audience advertising missed:** 1950s housewives, in a social context where store ads had little purchase.\n\n## Who is being moved\n- **Buyers**, persuaded by demonstration and social obligation rather than packaging.\n- **A whole generation of women**, drawn into a new kind of salesforce.\n\n## The setup\n- The product is genuinely good but **fails in stores**.\n- Its key feature is invisible without a live demo.\n- The proposed channel is social, in-home, and personal.\n\n## Your task\nThe obvious focus is the plastic. Reason about the channel instead:\n- Why does the identical product fail on a shelf and thrive in a living room?\n- What does the party format supply — comprehension, social pressure, distribution — that retail cannot?\n- When a good product underperforms, why should you look at the channel and buying *context* before blaming the product?\n\nName the forces at play, identify the decisive variable most people overlook, and assign your probability that the party plan outperforms retail.",
+    "answer_causal_chain": "Distribution *is* the product — the in-person demo solves the comprehension problem that retail couldn't. Social obligation and reciprocity: you buy because your neighbor hosted you in her home. It turns customers into a sales force (the model that later generalizes into direct-selling/MLM) and reaches 1950s housewives in a social context where store advertising couldn't. Tupperware was eventually pulled from stores entirely to protect the party channel.",
+    "answer_dominant_forces": "distribution_is_product, social_proof, identity_signaling",
+    "answer_common_mistake": "They focus on the plastic. The innovation was the *channel* and its social mechanics, not the product.",
+    "answer_nonobvious_force": "The identical product failed in stores and won in living rooms — so the channel, not the product, was the decisive variable.",
+    "answer_probability_note": "High-conviction lesson: when a good product underperforms, look at the channel and the buying *context* before blaming the product.  ---",
+    "status": "live"
+  }
+]

@@ -1,7 +1,19 @@
 'use client';
 import { useState } from 'react';
 
-export default function AIPopupCard({ score, brier, feedback }: { score: number, brier: number, feedback: string }) {
+export default function AIPopupCard({
+  score,
+  brier,
+  modelAccuracy,
+  feedback,
+}: {
+  score: number | null;
+  /* null on the Mental Models track, which is not scored on calibration */
+  brier?: number | null;
+  /* null on the Case Studies track, which has no model selection */
+  modelAccuracy?: number | null;
+  feedback: string;
+}) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -23,7 +35,13 @@ export default function AIPopupCard({ score, brier, feedback }: { score: number,
             <div className="flex justify-between items-center p-4 border-b border-subtle bg-surface-container-low">
               <div>
                 <h3 className="font-headline-sm text-primary">Session AI Synthesis</h3>
-                <p className="font-ui-label-sm text-on-surface-variant mt-1">Score: {score}/5 | Brier: {brier.toFixed(3)}</p>
+                <p className="font-ui-label-sm text-on-surface-variant mt-1">
+                  {[
+                    score ? `Reasoning: ${score}/5` : null,
+                    brier != null ? `Brier: ${brier.toFixed(3)}` : null,
+                    modelAccuracy != null ? `Models: ${Math.round(modelAccuracy * 100)}%` : null,
+                  ].filter(Boolean).join("  |  ") || "Not scored"}
+                </p>
               </div>
               <button 
                 onClick={() => setIsOpen(false)} 

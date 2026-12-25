@@ -6,10 +6,10 @@ import { useRouter } from 'next/navigation';
 type Force = { key: string; name: string; category: string; description: string };
 
 export default function ResponseForm({
-  scenarioId,
+  caseId,
   forces
 }: {
-  scenarioId: string;
+  caseId: string;
   forces: Force[];
 }) {
   const router = useRouter();
@@ -38,7 +38,7 @@ export default function ResponseForm({
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          scenarioId,
+          caseId,
           forcesIdentified: selectedForces,
           outcomeDistribution,
           rationale
@@ -50,9 +50,9 @@ export default function ResponseForm({
       const data = await res.json();
       
       // Store debrief data in sessionStorage to pass to next page (simplest for MVP)
-      sessionStorage.setItem(`debrief_${scenarioId}`, JSON.stringify(data.debrief));
+      sessionStorage.setItem(`debrief_${caseId}`, JSON.stringify(data.debrief));
 
-      router.push(`/scenario/${scenarioId}/debrief`);
+      router.push(`/scenario/${caseId}/debrief`);
     } catch (err) {
       console.error(err);
       alert('An error occurred submitting your response.');

@@ -4,9 +4,20 @@ import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { FORCE_CATEGORIES } from '@/lib/forces-content';
 
+type Debrief = {
+  answerKey: {
+    causal_chain: string;
+    dominant_forces: string;
+    common_mistake: string;
+    nonobvious_force: string;
+    probability_note: string;
+  };
+  scores: { brierScore: number; reasoningScore: number; feedback: string };
+};
+
 export default function DebriefPage({ params }: { params: Promise<{ id: string }> }) {
   const router = useRouter();
-  const [debrief, setDebrief] = useState<any>(null);
+  const [debrief, setDebrief] = useState<Debrief | null>(null);
   const [loading, setLoading] = useState(true);
   const [id, setId] = useState<string | null>(null);
 
@@ -28,7 +39,7 @@ export default function DebriefPage({ params }: { params: Promise<{ id: string }
 
       // Otherwise, fetch from Supabase via API (for persistent access)
       try {
-        const res = await fetch(`/api/debrief?scenarioId=${id}`);
+        const res = await fetch(`/api/debrief?caseId=${id}`);
         if (res.ok) {
           const data = await res.json();
           setDebrief(data.debrief);

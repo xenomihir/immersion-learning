@@ -4,9 +4,9 @@
     {
       "name": "history-immersion",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
-      "port": 3000,
-      "autoPort": true
+      "runtimeArgs": ["run", "dev", "--", "--port", "7777"],
+      "port": 7777,
+      "autoPort": false
     }
   ]
 }

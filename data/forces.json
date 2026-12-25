@@ -1,0 +1,177 @@
+[
+  {
+    "id": "605f1bc7-432e-1e65-dac3-34c8b9fec2ef",
+    "key": "comparative_advantage",
+    "name": "Comparative advantage",
+    "category": "Structural / economic",
+    "description": "No description provided."
+  },
+  {
+    "id": "57f08c61-362d-ccd4-32db-b05612156223",
+    "key": "rent_redistribution",
+    "name": "Rent redistribution",
+    "category": "Structural / economic",
+    "description": "who actually captures the value when rules change"
+  },
+  {
+    "id": "d546ae49-6683-47cb-a9a2-563c8a3e2a24",
+    "key": "cross_border_spillover",
+    "name": "Cross-border spillover",
+    "category": "Structural / economic",
+    "description": "a shock travels via currency, rates, or trade"
+  },
+  {
+    "id": "14fa955f-890c-dcfb-bace-93df3fa4150c",
+    "key": "demographic_momentum",
+    "name": "Demographic momentum",
+    "category": "Structural / economic",
+    "description": "population effects with multi-decade lags"
+  },
+  {
+    "id": "2e0099b7-494a-15f7-cba7-caf84ec85b07",
+    "key": "regime_change_loss_of_anchor",
+    "name": "Regime change / loss of anchor",
+    "category": "Structural / economic",
+    "description": "when the rules of the game themselves shift"
+  },
+  {
+    "id": "51678c0f-9417-560b-fc6c-9643ae797dd0",
+    "key": "crisis_as_enabler",
+    "name": "Crisis-as-enabler",
+    "category": "Structural / economic",
+    "description": "reforms that are impossible until they're necessary"
+  },
+  {
+    "id": "637e20aa-dba0-44a9-2177-9528754e4227",
+    "key": "retaliation_coordination_failure",
+    "name": "Retaliation & coordination failure",
+    "category": "Game-theoretic / systemic",
+    "description": "everyone defects, all lose"
+  },
+  {
+    "id": "76af7605-c0c1-68a7-d2c8-457bd7349977",
+    "key": "fallacy_of_composition",
+    "name": "Fallacy of composition",
+    "category": "Game-theoretic / systemic",
+    "description": "what helps one part hurts the whole"
+  },
+  {
+    "id": "9ae6d795-9a1b-c093-b75a-650c45069890",
+    "key": "moral_hazard_incentives",
+    "name": "Moral hazard & incentives",
+    "category": "Game-theoretic / systemic",
+    "description": "people optimize for what they're rewarded on"
+  },
+  {
+    "id": "afe54b5f-65ab-ec2b-b65b-b047c62e76bf",
+    "key": "goodhart_s_law",
+    "name": "Goodhart's Law",
+    "category": "Game-theoretic / systemic",
+    "description": "when a measure becomes a target, it stops measuring"
+  },
+  {
+    "id": "3c794de2-b49b-ff2a-ea7b-b239d5d00d94",
+    "key": "unintended_consequences_second_and_third_order_effects",
+    "name": "Unintended consequences / second- and third-order effects",
+    "category": "Game-theoretic / systemic",
+    "description": "No description provided."
+  },
+  {
+    "id": "aad228a7-06e0-b3ce-f6a5-fbeefe0328fd",
+    "key": "institutions_mediate_shocks",
+    "name": "Institutions mediate shocks",
+    "category": "Game-theoretic / systemic",
+    "description": "same shock, opposite outcomes by context (path dependence)"
+  },
+  {
+    "id": "da1ee6ae-cea2-5407-11bd-072a8f63bf25",
+    "key": "reflexivity",
+    "name": "Reflexivity",
+    "category": "Behavioral / market",
+    "description": "expectations change the outcome they're predicting"
+  },
+  {
+    "id": "c81011e7-961d-3c3c-0b2b-6b486e3bfcc2",
+    "key": "mean_reversion_cycles",
+    "name": "Mean reversion & cycles",
+    "category": "Behavioral / market",
+    "description": "No description provided."
+  },
+  {
+    "id": "c6e00a9b-61db-7f96-6bf8-2ffe1bf12ea8",
+    "key": "loss_aversion_the_endowment_effect",
+    "name": "Loss aversion & the endowment effect",
+    "category": "Behavioral / market",
+    "description": "No description provided."
+  },
+  {
+    "id": "bf37c5bc-f444-614b-745f-df26f725d614",
+    "key": "narrative_momentum",
+    "name": "Narrative momentum",
+    "category": "Behavioral / market",
+    "description": "the story drives the price drives the story"
+  },
+  {
+    "id": "9b93072d-dc53-9ea6-6206-cb57869774b8",
+    "key": "social_proof_reciprocity",
+    "name": "Social proof & reciprocity",
+    "category": "Behavioral / market",
+    "description": "No description provided."
+  },
+  {
+    "id": "fcd95bde-ea73-769d-dc61-9e5e0042ae6d",
+    "key": "signaling",
+    "name": "Signaling",
+    "category": "Behavioral / market",
+    "description": "especially costly signals (credible because they cost you something)"
+  },
+  {
+    "id": "86c39796-7b7d-a2a9-3c5d-78a810709965",
+    "key": "manufactured_scarcity",
+    "name": "Manufactured scarcity",
+    "category": "Marketing / strategy",
+    "description": "No description provided."
+  },
+  {
+    "id": "29722f85-27af-3356-37b9-0bcfe20a24d4",
+    "key": "counter_positioning",
+    "name": "Counter-positioning",
+    "category": "Marketing / strategy",
+    "description": "turning a weakness into the pitch"
+  },
+  {
+    "id": "3d58566e-d167-2e21-7585-25f700c37eec",
+    "key": "identity_tribal_signaling",
+    "name": "Identity & tribal signaling",
+    "category": "Marketing / strategy",
+    "description": "people buy who they are, not what works"
+  },
+  {
+    "id": "d8701f26-af13-4115-4263-679bdeee0b35",
+    "key": "buyer_user",
+    "name": "Buyer ≠ user",
+    "category": "Marketing / strategy",
+    "description": "the purchaser and the consumer are different people"
+  },
+  {
+    "id": "ba589476-6fd4-f982-5c6d-d30fb30971d9",
+    "key": "meaning_malleability",
+    "name": "Meaning malleability",
+    "category": "Marketing / strategy",
+    "description": "a product's meaning can change without the product changing"
+  },
+  {
+    "id": "d0043fad-da3d-1a16-f6ae-d0b07b72c543",
+    "key": "problem_manufacturing",
+    "name": "Problem manufacturing",
+    "category": "Marketing / strategy",
+    "description": "create the anxiety, then sell the cure"
+  },
+  {
+    "id": "c7b70563-edab-fff0-4fc9-b684e916359a",
+    "key": "distribution_is_the_product",
+    "name": "Distribution-is-the-product",
+    "category": "Marketing / strategy",
+    "description": "the channel, not the thing, is the innovation"
+  }
+]

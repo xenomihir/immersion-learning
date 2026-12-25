@@ -6,8 +6,10 @@ import { usePathname } from 'next/navigation';
 export default function Sidebar() {
   const pathname = usePathname();
 
+  /* Libraries first, then the reference material and the record. */
   const navItems = [
-    { href: '/', label: 'Dashboard', icon: 'dashboard' },
+    { href: '/', label: 'Historical Cases', icon: 'history_edu' },
+    { href: '/mental-models', label: 'Mental Models', icon: 'neurology' },
     { href: '/learn', label: 'Forces Framework', icon: 'school' },
     { href: '/profile', label: 'Learner Profile', icon: 'person_book' },
   ];
