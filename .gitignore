@@ -48,3 +48,6 @@ next-env.d.ts
 # the parsed reference/fs-blog/mental-models-index.json, which is committed.
 /reference/fs-blog/pages/
 /reference/fs-blog/index.html
+
+# generated export for Sunday Recall
+/dist/
