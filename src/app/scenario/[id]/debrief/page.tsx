@@ -5,6 +5,8 @@ import { useRouter } from 'next/navigation';
 import { FORCE_CATEGORIES } from '@/lib/forces-content';
 
 type Debrief = {
+  /* false when the server could not write the attempt to disk */
+  saved?: boolean;
   answerKey: {
     causal_chain: string;
     dominant_forces: string;
@@ -83,6 +85,11 @@ export default function DebriefPage({ params }: { params: Promise<{ id: string }
       <div className="mb-stack-sm">
         <h2 className="font-display-lg text-display-lg text-primary mb-unit tracking-tight">Scenario Debrief</h2>
         <p className="font-body-md text-body-md text-on-surface-variant">How well did you calibrate and reason?</p>
+        {debrief.saved === false && (
+          <p className="font-ui-label-md text-ui-label-md text-on-surface-variant mt-2">
+            This online copy can&apos;t keep a history, so this result lasts only until you close the tab.
+          </p>
+        )}
       </div>
 
       {/* Score Cards */}

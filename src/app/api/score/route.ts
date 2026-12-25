@@ -53,6 +53,18 @@ async function judge(prompt: string, schema: Schema): Promise<Record<string, unk
 const clamp1to5 = (n: unknown) =>
   Math.max(1, Math.min(5, Math.round(typeof n === 'number' ? n : 3)));
 
+/* A hosted copy (Vercel) has a read-only disk. By the time we save, the
+   answer is already scored and graded, so losing the history entry must
+   not cost the learner their debrief — which the browser holds anyway. */
+function keep<T>(save: () => T): T | null {
+  try {
+    return save();
+  } catch (error) {
+    console.error('Could not save to data/user, returning the result unsaved:', error);
+    return null;
+  }
+}
+
 /* ── Mental Models ──────────────────────────────────────────── */
 
 async function scoreMentalModelCase(c: MentalModelCase, rationale: string, selected: string[]) {
@@ -102,7 +114,7 @@ addressed to the learner as "you".`;
           'Your written analysis was not graded — the AI reviewer was unreachable, so this run is offline. Your model selection below is scored in full.',
       };
 
-  const record = saveResponse({
+  const record = keep(() => saveResponse({
     user_id: LOCAL_USER_ID,
     case_id: c.id,
     track: 'mental-models',
@@ -113,13 +125,14 @@ addressed to the learner as "you".`;
     model_precision: selection.precision,
     reasoning_score: judgement.reasoning_score || null,
     ai_feedback: judgement.feedback,
-  });
+  }));
 
   return {
-    responseId: record.id,
+    responseId: record?.id ?? null,
     debrief: {
       track: 'mental-models' as const,
       title: c.title,
+      saved: record !== null,
       answerKey: {
         summary: c.answer.summary,
         per_model: c.answer.per_model.map(m => ({
@@ -206,7 +219,7 @@ as "you".`;
           'Your rationale was not graded — the AI reviewer was unreachable, so this run is offline. Your Brier score and the answer key below are unaffected.',
       };
 
-  const record = saveResponse({
+  const record = keep(() => saveResponse({
     user_id: LOCAL_USER_ID,
     case_id: c.id,
     track: 'case-studies',
@@ -218,15 +231,16 @@ as "you".`;
     missed_nonobvious_force: judgement.missed_nonobvious_force ?? null,
     reasoning_score: judgement.reasoning_score || null,
     ai_feedback: judgement.feedback,
-  });
+  }));
 
   await updateProfile(rationale, judgement.reasoning_score, brierScore);
 
   return {
-    responseId: record.id,
+    responseId: record?.id ?? null,
     debrief: {
       track: 'case-studies' as const,
       title: c.title,
+      saved: record !== null,
       answerKey: {
         causal_chain: c.answer_causal_chain,
         dominant_forces: c.answer_dominant_forces,
@@ -276,13 +290,13 @@ note on how this learner thinks.`,
      rather than overwriting real history with placeholders. */
   if (!raw) return;
 
-  saveProfile({
+  keep(() => saveProfile({
     user_id: LOCAL_USER_ID,
     recurring_biases: Array.isArray(raw.recurring_biases)
       ? raw.recurring_biases.map(String)
       : profile.recurring_biases,
     session_notes: [...profile.session_notes, String(raw.session_note ?? '')].filter(Boolean),
-  });
+  }));
 }
 
 /* ── Route ──────────────────────────────────────────────────── */

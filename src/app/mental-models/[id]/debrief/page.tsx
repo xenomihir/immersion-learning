@@ -6,6 +6,8 @@ import Link from 'next/link';
 
 type Debrief = {
   title: string;
+  /* false when the server could not write the attempt to disk */
+  saved?: boolean;
   answerKey: {
     summary: string;
     per_model: { key: string; why: string; name: string; categoryLabel: string; source: string | null }[];
@@ -104,6 +106,11 @@ export default function MentalModelDebriefPage({ params }: { params: Promise<{ i
       <div>
         <h2 className="font-display-lg text-display-lg text-primary mb-unit tracking-tight">Case Debrief</h2>
         <p className="font-body-md text-body-md text-on-surface-variant">{selection.verdict}.</p>
+        {debrief.saved === false && (
+          <p className="font-ui-label-md text-ui-label-md text-on-surface-variant mt-2">
+            This online copy can&apos;t keep a history, so this result lasts only until you close the tab.
+          </p>
+        )}
       </div>
 
       {/* Scores */}

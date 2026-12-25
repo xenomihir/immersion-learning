@@ -73,6 +73,19 @@ The builder derives the id, difficulty, read time, and the deterministically shu
 `content/mental-models/COVERAGE.md` is regenerated on every run and lists which of
 the 101 models still have no case.
 
+### Sunday Recall
+
+The Mental Models cases are also served in Sunday Recall, a separate private weekly quiz
+page on claude.ai. It is the main place they are read; this app stays the authoring and
+validation pipeline. `npm run data:recall` exports the library to `dist/recall/cases/`
+(gitignored), which is then uploaded beside that page. Written answers there are graded
+by Claude; the Gemini-only rule above applies to this app.
+
+### Hosted copy
+
+Vercel's disk is read-only, so attempts made there are scored but not saved.
+`/api/score` returns `saved: false` and the debrief says so.
+
 ---
 
 
@@ -87,4 +100,5 @@ Use the following standard commands to operate this repository:
 
 - **Rebuild all data**: `npm run data:build`
 - **Rebuild Mental Models cases only**: `npm run data:cases`
+- **Export cases for Sunday Recall**: `npm run data:recall`
 - **Run the scoring self-check**: `npm test`

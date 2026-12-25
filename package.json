@@ -9,6 +9,7 @@
     "lint": "eslint",
     "data:build": "node scripts/build-local-data.js && node scripts/build-mm-cases.js",
     "data:cases": "node scripts/build-mm-cases.js",
+    "data:recall": "node scripts/export-recall.js",
     "test": "node scripts/test-scoring.ts"
   },
   "dependencies": {
