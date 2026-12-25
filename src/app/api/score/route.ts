@@ -42,8 +42,18 @@ async function judge(prompt: string, schema: Schema): Promise<Record<string, unk
       model: 'gemini-2.5-flash',
       config: { responseMimeType: 'application/json', responseSchema: schema },
     });
-    const result = await chat.sendMessage({ message: prompt });
-    return JSON.parse(result.text || '{}');
+    /* "High demand" 503s are common and pass within seconds, so try
+       three times before giving up on feedback. */
+    for (let attempt = 1; ; attempt++) {
+      try {
+        const result = await chat.sendMessage({ message: prompt });
+        return JSON.parse(result.text || '{}');
+      } catch (error) {
+        const busy = (error as { status?: number })?.status === 503;
+        if (!busy || attempt === 3) throw error;
+        await new Promise(resolve => setTimeout(resolve, attempt * 1000));
+      }
+    }
   } catch (error) {
     console.error('Gemini judgement unavailable, falling back to local scoring:', error);
     return null;
